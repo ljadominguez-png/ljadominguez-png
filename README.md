@@ -35,7 +35,8 @@ I'm a Computer Science student exploring the intersection of clean software arch
 
 
 ---
+### Contributions City
 
-### Contributions Calendar
-
-![](./profile-3d-contrib/profile-green-animate.svg)
+<p align="center">
+  <img src="./contribution-city.svg" alt="GitHub Contribution City" />
+</p>
