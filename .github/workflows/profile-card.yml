@@ -1,38 +1,14 @@
-name: Build Monochrome Halftone Profile Card
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-  push:
-    paths:
-      - "generator/**"
-
-permissions:
-  contents: write
-
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-
-      - name: Setup .NET
-        uses: actions/setup-dotnet@v4
-        with:
-          dotnet-version: "8.0.x"
-
-      - name: Generate Monochrome Halftone SVG
+- name: Generate Monochrome Halftone SVGs
         working-directory: generator
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
-        run: dotnet run -- ../assets/profile-card.svg
+        run: dotnet run -- ../assets
 
-      - name: Commit & Push Updated SVG
+      - name: Commit & Push Updated SVGs
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add assets/profile-card.svg
-          git commit -m "chore(profile): update monochrome halftone card" || exit 0
+          git add assets/*.svg
+          git commit -m "chore(profile): update modular monochrome halftone SVGs" || exit 0
           git push
