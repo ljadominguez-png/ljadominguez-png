@@ -1,5 +1,5 @@
 {
-  "theme": "solarized",
+  "theme": "monochrome",
   "cards": [
     "hero",
     "socials",
@@ -8,6 +8,17 @@
     "3d",
     "languages"
   ],
+  "darkColors": {
+    "accentA": "#FFFFFF",
+    "accentB": "#FFFFFF",
+    "panel": "#000000",
+    "text": "#FFFFFF"
+  },
+  "lightColors": {
+    "accentA": "#000000",
+    "accentB": "#575757",
+    "text": "#808080"
+  },
   "options": {
     "hero": {
       "name": "Laurence Dominguez",
