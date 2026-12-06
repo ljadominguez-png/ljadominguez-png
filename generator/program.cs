@@ -359,13 +359,29 @@ string statsSvg = $$"""
 await File.WriteAllTextAsync(Path.Combine(outputDir, "03-stats.svg"), statsSvg);
 
 // =========================================================================
-// 4. M3 EXPRESSIVE MULTI-SHAPE HALFTONE LANDSCAPE (04-halftone.svg)
+// 4. M3 EXPRESSIVE SMOOTH POLY-SIDED (>5) HALFTONE LANDSCAPE (04-halftone.svg)
 // =========================================================================
 var halftoneDotsSvg = new StringBuilder();
 double gridX = 28, gridY = 134;
 int cols = Math.Max(1, weeks.Count);
 double colStep = cols > 1 ? 842.0 / (cols - 1) : 15.9;
 double rowStep = 16.4;
+
+static string BuildSmoothPolygonPoints(double cx, double cy, double baseR, int sides, double wobbleAmp, int phaseSeed)
+{
+    var pts = new StringBuilder();
+    for (int k = 0; k < sides; k++)
+    {
+        double angle = (2.0 * Math.PI * k / sides) - (Math.PI / 2.0);
+        double wave = Math.Sin((k * 2.1) + phaseSeed) * wobbleAmp;
+        double rad = Math.Max(1.2, baseR + wave);
+        double px = cx + (Math.Cos(angle) * rad);
+        double py = cy + (Math.Sin(angle) * rad);
+        if (k > 0) pts.Append(' ');
+        pts.Append($"{px:F2},{py:F2}");
+    }
+    return pts.ToString();
+}
 
 for (int w = 0; w < weeks.Count; w++)
 {
@@ -376,7 +392,7 @@ for (int w = 0; w < weeks.Count; w++)
         double cx = gridX + (w * colStep);
         double cy = gridY + (d * rowStep);
         double ratio = (double)c / maxDayCount;
-        double r = c == 0 ? 1.45 : 2.5 + (Math.Sqrt(ratio) * 3.9);
+        double r = c == 0 ? 1.45 : 2.6 + (Math.Sqrt(ratio) * 3.8);
         string fill = c == 0 ? "var(--dot-zero)"
             : ratio < 0.25 ? "var(--dot-low)"
             : ratio < 0.60 ? "var(--dot-mid)"
@@ -392,16 +408,21 @@ for (int w = 0; w < weeks.Count; w++)
             continue;
         }
 
-        int shapeKind = (w * 7 + d * 13 + c) % 4;
-        double dur = 2.4 + (((w + d) % 5) * 0.35);
-        string animAttr = $"""class="exp-shape-loop" style="animation-delay:{delay:F2}s" """;
+        // Only >5-sided smooth shapes (6, 8, and 12 sides) with rounded stroke joins
+        int shapeKind = (w * 7 + d * 13 + c) % 3;
+        double dur = 2.6 + (((w + d) % 5) * 0.35);
+        string animAttr = $"""class="exp-shape-loop" style="animation-delay:{delay:F2}s" stroke="{fill}" stroke-width="1.3" stroke-linejoin="round" """;
 
         string shapeMarkup = shapeKind switch
         {
-            0 => $"""<circle cx="{cx:F1}" cy="{cy:F1}" r="{r:F2}" fill="{fill}" {animAttr}><animate attributeName="r" values="{r:F2};{(r * 1.22):F2};{r:F2}" dur="{dur:F1}s" begin="{delay:F2}s" repeatCount="indefinite" /><title>{tooltip}</title></circle>""",
-            1 => $"""<rect x="{cx - r:F2}" y="{cy - r:F2}" width="{r * 2:F2}" height="{r * 2:F2}" rx="{Math.Max(1.5, r * 0.55):F2}" fill="{fill}" {animAttr}><animateTransform attributeName="transform" type="rotate" values="0 {cx:F1} {cy:F1};45 {cx:F1} {cy:F1};0 {cx:F1} {cy:F1}" dur="{dur:F1}s" begin="{delay:F2}s" repeatCount="indefinite" /><title>{tooltip}</title></rect>""",
-            2 => $"""<polygon points="{cx:F1},{cy - r * 1.15:F2} {cx + r * 1.15:F2},{cy:F1} {cx:F1},{cy + r * 1.15:F2} {cx - r * 1.15:F2},{cy:F1}" fill="{fill}" {animAttr}><animateTransform attributeName="transform" type="rotate" values="0 {cx:F1} {cy:F1};-45 {cx:F1} {cy:F1};0 {cx:F1} {cy:F1}" dur="{dur:F1}s" begin="{delay:F2}s" repeatCount="indefinite" /><title>{tooltip}</title></polygon>""",
-            _ => $"""<polygon points="{cx:F1},{cy - r * 1.2:F2} {cx + r * 1.15:F2},{cy + r * 0.95:F2} {cx - r * 1.15:F2},{cy + r * 0.95:F2}" fill="{fill}" {animAttr}><animateTransform attributeName="transform" type="rotate" values="0 {cx:F1} {cy:F1};60 {cx:F1} {cy:F1};0 {cx:F1} {cy:F1}" dur="{dur:F1}s" begin="{delay:F2}s" repeatCount="indefinite" /><title>{tooltip}</title></polygon>"""
+            // 6-sided smooth hexagon
+            0 => $"""<polygon points="{BuildSmoothPolygonPoints(cx, cy, r * 1.12, 6, r * 0.08, w + d)}" fill="{fill}" {animAttr}><animateTransform attributeName="transform" type="rotate" values="0 {cx:F1} {cy:F1};30 {cx:F1} {cy:F1};0 {cx:F1} {cy:F1}" dur="{dur:F1}s" begin="{delay:F2}s" repeatCount="indefinite" /><title>{tooltip}</title></polygon>""",
+
+            // 8-sided smooth octagon
+            1 => $"""<polygon points="{BuildSmoothPolygonPoints(cx, cy, r * 1.15, 8, r * 0.10, w * 2 + d)}" fill="{fill}" {animAttr}><animateTransform attributeName="transform" type="rotate" values="0 {cx:F1} {cy:F1};-22.5 {cx:F1} {cy:F1};0 {cx:F1} {cy:F1}" dur="{dur:F1}s" begin="{delay:F2}s" repeatCount="indefinite" /><title>{tooltip}</title></polygon>""",
+
+            // 12-sided organic M3 blob
+            _ => $"""<polygon points="{BuildSmoothPolygonPoints(cx, cy, r * 1.14, 12, r * 0.16, w + d * 3)}" fill="{fill}" {animAttr}><animateTransform attributeName="transform" type="rotate" values="0 {cx:F1} {cy:F1};20 {cx:F1} {cy:F1};0 {cx:F1} {cy:F1}" dur="{dur:F1}s" begin="{delay:F2}s" repeatCount="indefinite" /><title>{tooltip}</title></polygon>"""
         };
 
         halftoneDotsSvg.AppendLine($"  {shapeMarkup}");
@@ -415,7 +436,7 @@ string halftoneSvg = $$"""
   </defs>
   <rect x="0.5" y="0.5" width="899" height="291" rx="24" fill="var(--surface-container-low)" stroke="var(--outline)" />
 
-  <text x="28" y="31" class="mono m3-label">CONTRIBUTION LANDSCAPE · M3 EXPRESSIVE HALFTONE</text>
+  <text x="28" y="31" class="mono m3-label">CONTRIBUTION LANDSCAPE · M3 SMOOTH POLY-HALFTONE</text>
   <text x="28" y="72" class="sans m3-num">{{totalYear:N0}}</text>
   <text x="28" y="96" class="sans m3-muted" font-size="14">contributions in the last year</text>
 
@@ -442,7 +463,7 @@ string halftoneSvg = $$"""
   <circle cx="84" cy="268" r="2.6" fill="var(--dot-low)" />
   <circle cx="99" cy="268" r="3.9" fill="var(--dot-mid)" />
   <circle cx="116" cy="268" r="5.3" fill="var(--dot-high)" />
-  <text x="132" y="272" class="mono m3-muted">More · peak {{maxDayCount}}/day · M3 shapes &amp; loops · hover any shape</text>
+  <text x="132" y="272" class="mono m3-muted">More · peak {{maxDayCount}}/day · smooth >5-sided shapes · hover any shape</text>
 </svg>
 """;
 await File.WriteAllTextAsync(Path.Combine(outputDir, "04-halftone.svg"), halftoneSvg);
