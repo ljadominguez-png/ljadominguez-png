@@ -10,7 +10,7 @@ var outputDir = args.Length > 0 ? args[0] : "../assets";
 Directory.CreateDirectory(outputDir);
 
 using var http = new HttpClient();
-http.DefaultRequestHeaders.UserAgent.Add(new ProductInfoHeaderValue("M3MonochromeGen", "3.0"));
+http.DefaultRequestHeaders.UserAgent.Add(new ProductInfoHeaderValue("M3MonochromeGen", "3.1"));
 http.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Bearer", token);
 
 const string query = """
@@ -103,14 +103,14 @@ var favWeekdayGroup = allDays
 string favWeekdayName = dayNames[Math.Clamp(favWeekdayGroup.Key, 0, 6)];
 int favWeekdayCount = favWeekdayGroup.Sum(x => x.ContributionCount);
 
-// Material 3 Monochrome Tonal Palette + Looping Motion
+// Material 3 Monochrome Tonal Palette + Safe Looping Motion
 const string M3Styles = """
     <style>
       :root {
         --m3-surface: #121212;
         --m3-surface-low: #181818;
         --m3-surface-high: #222222;
-        --m3-surface-highest: #2B2B2B;
+        --m3-surface-highest: #2C2C2C;
         --m3-outline: #383838;
         --m3-on-surface: #F2F2F2;
         --m3-on-surface-var: #A8A8A8;
@@ -126,7 +126,7 @@ const string M3Styles = """
           --m3-surface: #F8F9FA;
           --m3-surface-low: #FFFFFF;
           --m3-surface-high: #F1F3F4;
-          --m3-surface-highest: #E6E8EB;
+          --m3-surface-highest: #E4E7EB;
           --m3-outline: #D4D7DC;
           --m3-on-surface: #141414;
           --m3-on-surface-var: #5F6368;
@@ -139,7 +139,6 @@ const string M3Styles = """
         }
       }
 
-      /* M3 Expressive & Standard Motion Curves */
       .sans { font-family: "Google Sans", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
       .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace; }
 
@@ -156,8 +155,8 @@ const string M3Styles = """
       .code-hi { font-size: 11.5px; fill: var(--m3-on-surface); font-weight: 700; }
 
       @keyframes m3Breathe {
-        0%, 100% { opacity: 1; transform: scale(1); }
-        50% { opacity: 0.45; transform: scale(0.88); }
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.32; }
       }
       @keyframes m3Caret {
         0%, 48% { opacity: 1; }
@@ -169,32 +168,18 @@ const string M3Styles = """
       }
       @keyframes m3DotLoop {
         0%, 100% { opacity: 1; }
-        50% { opacity: 0.52; }
+        50% { opacity: 0.48; }
       }
       @keyframes m3BarLoop {
-        0%, 100% { transform: scaleY(1); }
-        50% { transform: scaleY(0.92); }
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.62; }
       }
 
-      .m3-pulse {
-        transform-box: fill-box;
-        transform-origin: center;
-        animation: m3Breathe 2.8s cubic-bezier(0.2, 0.0, 0.0, 1.0) infinite;
-      }
-      .m3-caret {
-        animation: m3Caret 1.1s steps(1, end) infinite;
-      }
-      .m3-tile-loop {
-        animation: m3TileLoop 3.6s cubic-bezier(0.2, 0.0, 0.0, 1.0) infinite;
-      }
-      .m3-dot-loop {
-        animation: m3DotLoop 3.2s cubic-bezier(0.2, 0.0, 0.0, 1.0) infinite;
-      }
-      .m3-bar-loop {
-        transform-box: fill-box;
-        transform-origin: bottom;
-        animation: m3BarLoop 3.4s cubic-bezier(0.2, 0.0, 0.0, 1.0) infinite;
-      }
+      .m3-pulse { animation: m3Breathe 2.8s cubic-bezier(0.2, 0.0, 0.0, 1.0) infinite; }
+      .m3-caret { animation: m3Caret 1.1s steps(1) infinite; }
+      .m3-tile-loop { animation: m3TileLoop 3.6s cubic-bezier(0.2, 0.0, 0.0, 1.0) infinite; }
+      .m3-dot-loop { animation: m3DotLoop 3.2s cubic-bezier(0.2, 0.0, 0.0, 1.0) infinite; }
+      .m3-bar-loop { animation: m3BarLoop 3.4s cubic-bezier(0.2, 0.0, 0.0, 1.0) infinite; }
     </style>
 """;
 
@@ -223,7 +208,6 @@ string heroSvg = $$"""
   <rect x="0.5" y="0.5" width="899" height="247" rx="20" fill="var(--m3-surface-low)" stroke="var(--m3-outline)" />
   <rect x="1" y="1" width="898" height="246" rx="19.5" fill="url(#m3HalftonePattern)" />
 
-  <!-- M3 Status Chip -->
   <rect x="34" y="28" width="336" height="24" rx="12" fill="var(--m3-surface-high)" />
   <circle cx="48" cy="40" r="4" fill="var(--m3-primary)" class="m3-pulse" />
   <text x="60" y="44" class="mono m3-muted">open for collaboration · freelancing · internship</text>
@@ -234,7 +218,6 @@ string heroSvg = $$"""
 
 {{heroPillsSvg}}
 
-  <!-- M3 Tonal Code Container (profile.cs) -->
   <rect x="544" y="28" width="324" height="192" rx="16" fill="var(--m3-surface)" stroke="var(--m3-outline)" />
   <rect x="545" y="29" width="322" height="28" rx="15.5" fill="var(--m3-surface-high)" />
   <circle cx="562" cy="43" r="3.5" fill="var(--m3-on-surface)" opacity="0.8" />
@@ -262,7 +245,7 @@ string heroSvg = $$"""
 await File.WriteAllTextAsync(Path.Combine(outputDir, "01-hero.svg"), heroSvg);
 
 // =========================================================================
-// 2. M3 MONOCHROME TECH STACK BENTO WITH LOOPING TILES (02-tech-stack.svg)
+// 2. M3 MONOCHROME TECH STACK BENTO (02-tech-stack.svg)
 // =========================================================================
 var techItems = new (string Name, string Glyphs)[]
 {
@@ -323,8 +306,8 @@ for (int i = 0; i < miniStats.Length; i++)
     double mx = 28 + (col * 136);
     double my = 88 + (row * 66);
     miniCardsSvg.AppendLine($"""  <rect x="{mx:F1}" y="{my:F1}" width="128" height="58" rx="12" fill="var(--m3-surface-high)" />""");
-    miniCardsSvg.AppendLine($"""  <text x="{mx + 12:F1}" y="{my + 20:F1}" class="mono" font-size="9" fill="var(--m3-on-surface-var)">{miniStats[i].Label}</text>""");
-    miniCardsSvg.AppendLine($"""  <text x="{mx + 12:F1}" y="{my + 44:F1}" class="sans m3-stat">{miniStats[i].Value} <tspan class="mono m3-muted" font-weight="400">{miniStats[i].Sub}</tspan></text>""");
+    miniCardsSvg.AppendLine($"""  <text x="{mx + 12:F1}" y="{my + 20:F1}" class="mono" font-size="9" fill="var(--m3-on-surface-var)">{EscapeXml(miniStats[i].Label)}</text>""");
+    miniCardsSvg.AppendLine($"""  <text x="{mx + 12:F1}" y="{my + 44:F1}" class="sans m3-stat">{EscapeXml(miniStats[i].Value)} <tspan class="mono m3-muted" font-weight="400">{EscapeXml(miniStats[i].Sub)}</tspan></text>""");
 }
 
 var weeklyBarsSvg = new StringBuilder();
@@ -355,7 +338,7 @@ string statsSvg = $$"""
   <line x1="468" y1="{{chartBottom - ((avgPerWeek / maxWeek) * chartH):F1}}" x2="866" y2="{{chartBottom - ((avgPerWeek / maxWeek) * chartH):F1}}" stroke="var(--m3-outline)" stroke-dasharray="3 3" />
 {{weeklyBarsSvg}}
   <text x="468" y="224" class="mono" font-size="10" fill="var(--m3-on-surface-var)">12 months ago</text>
-  <text x="667" y="224" text-anchor="middle" class="mono" font-size="10" fill="var(--m3-on-surface-var)">— avg {{Math.Round(avgPerWeek)}} / week —</text>
+  <text x="667" y="224" text-anchor="middle" class="mono" font-size="10" fill="var(--m3-on-surface-var)">- avg {{Math.Round(avgPerWeek)}} / week -</text>
   <text x="866" y="224" text-anchor="end" class="mono" font-size="10" fill="var(--m3-on-surface-var)">now</text>
 </svg>
 """;
@@ -388,7 +371,7 @@ for (int w = 0; w < weeks.Count; w++)
         double delay = (w * 0.04) + (d * 0.08);
 
         halftoneDotsSvg.AppendLine(
-            $"""  <circle cx="{cx:F1}" cy="{cy:F1}" r="{r:F2}" fill="{fill}"{loopClass} style="animation-delay:{delay:F2}s"><title>{days[d].Date}: {c} contributions</title></circle>""");
+            $"""  <circle cx="{cx:F1}" cy="{cy:F1}" r="{r:F2}" fill="{fill}"{loopClass} style="animation-delay:{delay:F2}s"><title>{EscapeXml(days[d].Date)}: {c} contributions</title></circle>""");
     }
 }
 
@@ -403,7 +386,6 @@ string halftoneSvg = $$"""
   <text x="28" y="70" class="sans m3-num">{{totalYear:N0}}</text>
   <text x="28" y="92" class="sans m3-muted" font-size="13">contributions in the last year</text>
 
-  <!-- Right 2x2 M3 Tonal Stat Pills -->
   <rect x="536" y="18" width="160" height="52" rx="12" fill="var(--m3-surface-high)" />
   <text x="548" y="33" class="mono" font-size="9" fill="var(--m3-on-surface-var)">BEST DAY</text>
   <text x="548" y="50" class="sans m3-stat">{{bestDay.ContributionCount}} <tspan class="mono m3-muted" font-size="10" font-weight="400">{{EscapeXml(bestDayLabel)}}</tspan></text>
@@ -414,22 +396,20 @@ string halftoneSvg = $$"""
 
   <rect x="536" y="76" width="160" height="44" rx="12" fill="var(--m3-surface-high)" />
   <text x="548" y="91" class="mono" font-size="9" fill="var(--m3-on-surface-var)">FAVOURITE WEEKDAY</text>
-  <text x="548" y="108" class="sans" font-size="14" font-weight="700" fill="var(--m3-on-surface)">{{favWeekdayName}} <tspan class="mono m3-muted" font-size="10" font-weight="400">({{favWeekdayCount}})</tspan></text>
+  <text x="548" y="108" class="sans" font-size="14" font-weight="700" fill="var(--m3-on-surface)">{{EscapeXml(favWeekdayName)}} <tspan class="mono m3-muted" font-size="10" font-weight="400">({{favWeekdayCount}})</tspan></text>
 
   <rect x="706" y="76" width="164" height="44" rx="12" fill="var(--m3-surface-high)" />
   <text x="718" y="91" class="mono" font-size="9" fill="var(--m3-on-surface-var)">ACTIVE DAYS</text>
   <text x="718" y="108" class="sans" font-size="14" font-weight="700" fill="var(--m3-on-surface)">{{activeDays}} <tspan class="mono m3-muted" font-size="10" font-weight="400">({{activePct}}%)</tspan></text>
 
-  <!-- 53x7 Halftone Matrix -->
 {{halftoneDotsSvg}}
 
-  <!-- Halftone Scale Legend -->
   <text x="28" y="268" class="mono" font-size="10" fill="var(--m3-on-surface-var)">Less</text>
   <circle cx="66" cy="264" r="1.4" fill="var(--dot-zero)" />
   <circle cx="78" cy="264" r="2.5" fill="var(--dot-low)" />
   <circle cx="92" cy="264" r="3.8" fill="var(--dot-mid)" />
   <circle cx="108" cy="264" r="5.2" fill="var(--dot-high)" />
-  <text x="122" y="268" class="mono" font-size="10" fill="var(--m3-on-surface-var)">More · peak {{maxDayCount}}/day · dot radius ∝ √contributions · hover any dot for date</text>
+  <text x="122" y="268" class="mono" font-size="10" fill="var(--m3-on-surface-var)">More · peak {{maxDayCount}}/day · dot size ~ sqrt(commits) · hover any dot for date</text>
 </svg>
 """;
 await File.WriteAllTextAsync(Path.Combine(outputDir, "04-halftone.svg"), halftoneSvg);
