@@ -38,5 +38,5 @@ I'm a Computer Science student exploring the intersection of clean software arch
 ### Contributions City
 
 <p align="center">
-  <img src="./contribution-city.svg" alt="GitHub Contribution City" />
+  <img src="./city/contribution-city.svg" alt="GitHub Contribution City" />
 </p>
