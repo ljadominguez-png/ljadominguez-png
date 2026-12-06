@@ -263,14 +263,22 @@ await File.WriteAllTextAsync(Path.Combine(outputDir, "01-hero.svg"), heroSvg);
 // =========================================================================
 var techItems = new (string Name, string Glyphs)[]
 {
-    ("Dart", """<polygon points="-1,-13 12,-2 12,12 -1,12 -13,0 -1,-13" fill="none" stroke="var(--on-surface)" stroke-width="1.8" stroke-linejoin="round"/><polygon points="-1,-13 12,-2 3.5,3.5 -8.5,-7.5" fill="var(--on-surface)"/>"""),
-    ("Flutter", """<polygon points="-2,-13 10,-13 -3.5,0.5 10,13 -2,13 -12,3 -12,-3" fill="var(--on-surface)" opacity="0.92"/><polygon points="0,2.5 10,13 -2,13 -6.5,8.5" fill="var(--on-surface-variant)"/>"""),
+    // Clean chamfered diamond mark (Dart)
+    ("Dart", """<polygon points="-2,-14 13,-1 13,13 -1,13 -14,1 -14,-11" fill="none" stroke="var(--on-surface)" stroke-width="2" stroke-linejoin="round"/><polyline points="-14,-11 3,5 13,13" fill="none" stroke="var(--on-surface)" stroke-width="1.8" stroke-linejoin="round"/>"""),
+    // Clean dual-ribbon chevron mark (Flutter)
+    ("Flutter", """<polygon points="-1,-14 12,-14 -3,1 12,14 -1,14 -13,1" fill="var(--on-surface)" opacity="0.92"/><polygon points="2,2 12,14 -1,14 -7,8" fill="var(--on-surface-variant)"/>"""),
+    // Bold M3 badge (C#)
     ("C#", """<rect x="-12" y="-12" width="24" height="24" rx="7" fill="var(--primary)"/><text x="0" y="4" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="var(--on-primary)">C#</text>"""),
+    // Clean geometric A ribbon (Azure)
     ("Azure", """<polygon points="1,-12 11,11 4,11 -1,1 -10,11 -11,11 -2,-6" fill="var(--on-surface)"/>"""),
+    // Clean frame badge (.NET)
     (".NET", """<rect x="-14" y="-10" width="28" height="20" rx="6" fill="none" stroke="var(--on-surface)" stroke-width="1.6"/><text x="0" y="3.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="var(--on-surface)">.NET</text>"""),
+    // Clean flame mark (Firebase)
     ("Firebase", """<path d="M-8,10 L-5,-11 L0,-2 L5,-8 L8,10 L0,13 Z" fill="none" stroke="var(--on-surface)" stroke-width="1.7" stroke-linejoin="round"/><path d="M-4,9 L-2,-3 L0,2 L3,-2 L4,9 Z" fill="var(--on-surface)" opacity="0.8"/>"""),
+    // Database cylinder (SQLite)
     ("SQLite", """<ellipse cx="0" cy="-8" rx="10" ry="3.8" fill="none" stroke="var(--on-surface)" stroke-width="1.6"/><path d="M-10,-8 V8 C-10,10.8 10,10.8 10,8 V-8" fill="none" stroke="var(--on-surface)" stroke-width="1.6"/><path d="M-10,0 C-10,2.6 10,2.6 10,0" fill="none" stroke="var(--on-surface)" stroke-width="1.6"/>"""),
-    ("PostgreSQL", """<path d="M-9,-2 C-9,-10 -1,-13 4.5,-10 C10,-8 11,-3 9,3 C7.5,7 5.5,9 4.5,13" fill="none" stroke="var(--on-surface)" stroke-width="1.8" stroke-linecap="round"/><path d="M-8,3 C-11,5 -11,9.5 -7,10.5" fill="none" stroke="var(--on-surface)" stroke-width="1.8" stroke-linecap="round"/><circle cx="-2" cy="-3.5" r="1.4" fill="var(--on-surface)"/>""")
+    // Clean elephant head & trunk (PostgreSQL)
+    ("PostgreSQL", """<path d="M-9,-1 C-9,-11 1,-14 7,-11 C12,-8 12,-2 9,3 C7,6 6,9 6,14" fill="none" stroke="var(--on-surface)" stroke-width="2" stroke-linecap="round"/><path d="M-8,3 C-12,5 -12,11 -7,12" fill="none" stroke="var(--on-surface)" stroke-width="2" stroke-linecap="round"/><circle cx="-1" cy="-4" r="1.6" fill="var(--on-surface)"/>""")
 };
 
 var bentoSvg = new StringBuilder();
