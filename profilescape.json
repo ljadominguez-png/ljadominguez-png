@@ -1,0 +1,43 @@
+{
+  "theme": "solarized",
+  "cards": [
+    "hero",
+    "socials",
+    "stats",
+    "3d",
+    "languages"
+  ],
+  "options": {
+    "hero": {
+      "name": "Laurence Dominguez",
+      "role": "Cross-Platform Mobile & Backend Developer",
+      "tagline": "Building offline-first apps with Flutter & Dart, scalable APIs with C# & Azure",
+      "chips": [
+        "Dart",
+        "Flutter",
+        "C#",
+        "Azure",
+        "Sqlite",
+        "Postgres",
+        "firebase"
+      ],
+      "status": "open for collaboration, <Freelancing, Internship>",
+      "statusColor": "accentB",
+      "codeLanguage": "Dart",
+      "codeFile": "profile.cs"
+    },
+    "socials": {
+      "links": {
+        "linkedin": "linkedin.com/in/dominguez-laurence-jhon-a-1419433b5",
+        "email": "dominguezlaurencej@gmail.com"
+      },
+      "auto": false
+    },
+    "stats": {
+      "hideTitle": true
+    },
+    "languages": {
+      "hideTitle": true
+    }
+  }
+}
