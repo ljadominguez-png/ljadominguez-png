@@ -10,7 +10,7 @@ var outputDir = args.Length > 0 ? args[0] : "../assets";
 Directory.CreateDirectory(outputDir);
 
 using var http = new HttpClient();
-http.DefaultRequestHeaders.UserAgent.Add(new ProductInfoHeaderValue("M3ExpressiveMonoGen", "4.0"));
+http.DefaultRequestHeaders.UserAgent.Add(new ProductInfoHeaderValue("M3ExpressiveMonoGen", "4.1"));
 http.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Bearer", token);
 
 const string query = """
@@ -156,7 +156,6 @@ const string M3ExpressiveStyles = """
       .code-dim { font-size: 12px; fill: var(--on-surface-variant); opacity: 0.6; }
       .code-hi { font-size: 12px; fill: var(--on-surface); font-weight: 700; }
 
-      /* Mobile Auto-Scaler for narrow viewports */
       @media (max-width: 600px) {
         .m3-headline { font-size: 42px; }
         .m3-title { font-size: 18px; }
@@ -169,7 +168,6 @@ const string M3ExpressiveStyles = """
         .code, .code-dim, .code-hi { font-size: 13.5px; }
       }
 
-      /* M3 Expressive Looping Keyframes */
       @keyframes expPulse {
         0%, 100% { opacity: 1; }
         50% { opacity: 0.28; }
@@ -182,7 +180,7 @@ const string M3ExpressiveStyles = """
         0%, 100% { fill: var(--surface-container); }
         50% { fill: var(--surface-container-high); }
       }
-      @keyframes expDotWave {
+      @keyframes expShapeLoop {
         0%, 100% { opacity: 1; }
         50% { opacity: 0.42; }
       }
@@ -194,7 +192,7 @@ const string M3ExpressiveStyles = """
       .exp-pulse { animation: expPulse 2.4s cubic-bezier(0.34, 1.45, 0.64, 1.0) infinite; }
       .exp-caret { animation: expCaret 1.05s steps(1) infinite; }
       .exp-tile { animation: expSurfaceShift 3.2s cubic-bezier(0.34, 1.45, 0.64, 1.0) infinite; }
-      .exp-dot { animation: expDotWave 2.8s cubic-bezier(0.34, 1.45, 0.64, 1.0) infinite; }
+      .exp-shape-loop { animation: expShapeLoop 2.6s cubic-bezier(0.34, 1.45, 0.64, 1.0) infinite; }
       .exp-bar { animation: expBarWave 3.0s cubic-bezier(0.34, 1.45, 0.64, 1.0) infinite; }
     </style>
 """;
@@ -224,7 +222,6 @@ string heroSvg = $$"""
   <rect x="0.5" y="0.5" width="899" height="251" rx="24" fill="var(--surface-container-low)" stroke="var(--outline)" />
   <rect x="1" y="1" width="898" height="250" rx="23.5" fill="url(#expHalftoneBg)" />
 
-  <!-- Expressive Stadium Status Pill -->
   <rect x="34" y="26" width="356" height="26" rx="13" fill="var(--surface-container)" stroke="var(--outline-variant)" />
   <circle cx="49" cy="39" r="4.2" fill="var(--primary)" class="exp-pulse" />
   <text x="62" y="43" class="mono m3-muted">open for collaboration · freelancing · internship</text>
@@ -235,7 +232,6 @@ string heroSvg = $$"""
 
 {{heroPillsSvg}}
 
-  <!-- Expressive Code Container -->
   <rect x="544" y="26" width="324" height="196" rx="18" fill="var(--surface)" stroke="var(--outline)" />
   <rect x="545" y="27" width="322" height="30" rx="17.5" fill="var(--surface-container)" />
   <circle cx="563" cy="42" r="3.8" fill="var(--primary)" />
@@ -264,7 +260,6 @@ await File.WriteAllTextAsync(Path.Combine(outputDir, "01-hero.svg"), heroSvg);
 
 // =========================================================================
 // 2. M3 EXPRESSIVE TECH STACK BENTO (02-tech-stack.svg)
-// Fixed scaling & centering on Dart, Flutter, and PostgreSQL
 // =========================================================================
 var techItems = new (string Name, string Glyphs)[]
 {
@@ -364,7 +359,7 @@ string statsSvg = $$"""
 await File.WriteAllTextAsync(Path.Combine(outputDir, "03-stats.svg"), statsSvg);
 
 // =========================================================================
-// 4. M3 EXPRESSIVE HALFTONE CONTRIBUTION LANDSCAPE (04-halftone.svg)
+// 4. M3 EXPRESSIVE MULTI-SHAPE HALFTONE LANDSCAPE (04-halftone.svg)
 // =========================================================================
 var halftoneDotsSvg = new StringBuilder();
 double gridX = 28, gridY = 134;
@@ -381,16 +376,35 @@ for (int w = 0; w < weeks.Count; w++)
         double cx = gridX + (w * colStep);
         double cy = gridY + (d * rowStep);
         double ratio = (double)c / maxDayCount;
-        double r = c == 0 ? 1.45 : 2.4 + (Math.Sqrt(ratio) * 3.8);
+        double r = c == 0 ? 1.45 : 2.5 + (Math.Sqrt(ratio) * 3.9);
         string fill = c == 0 ? "var(--dot-zero)"
             : ratio < 0.25 ? "var(--dot-low)"
             : ratio < 0.60 ? "var(--dot-mid)"
             : "var(--dot-high)";
-        string loopClass = c > 0 ? " class=\"exp-dot\"" : "";
-        double delay = (w * 0.04) + (d * 0.07);
 
-        halftoneDotsSvg.AppendLine(
-            $"""  <circle cx="{cx:F1}" cy="{cy:F1}" r="{r:F2}" fill="{fill}"{loopClass} style="animation-delay:{delay:F2}s"><title>{EscapeXml(days[d].Date)}: {c} contributions</title></circle>""");
+        string tooltip = $"{EscapeXml(days[d].Date)}: {c} contributions";
+        double delay = ((w * 0.05) + (d * 0.09)) % 2.6;
+
+        if (c == 0)
+        {
+            halftoneDotsSvg.AppendLine(
+                $"""  <circle cx="{cx:F1}" cy="{cy:F1}" r="{r:F2}" fill="{fill}"><title>{tooltip}</title></circle>""");
+            continue;
+        }
+
+        int shapeKind = (w * 7 + d * 13 + c) % 4;
+        double dur = 2.4 + (((w + d) % 5) * 0.35);
+        string animAttr = $"""class="exp-shape-loop" style="animation-delay:{delay:F2}s" """;
+
+        string shapeMarkup = shapeKind switch
+        {
+            0 => $"""<circle cx="{cx:F1}" cy="{cy:F1}" r="{r:F2}" fill="{fill}" {animAttr}><animate attributeName="r" values="{r:F2};{(r * 1.22):F2};{r:F2}" dur="{dur:F1}s" begin="{delay:F2}s" repeatCount="indefinite" /><title>{tooltip}</title></circle>""",
+            1 => $"""<rect x="{cx - r:F2}" y="{cy - r:F2}" width="{r * 2:F2}" height="{r * 2:F2}" rx="{Math.Max(1.5, r * 0.55):F2}" fill="{fill}" {animAttr}><animateTransform attributeName="transform" type="rotate" values="0 {cx:F1} {cy:F1};45 {cx:F1} {cy:F1};0 {cx:F1} {cy:F1}" dur="{dur:F1}s" begin="{delay:F2}s" repeatCount="indefinite" /><title>{tooltip}</title></rect>""",
+            2 => $"""<polygon points="{cx:F1},{cy - r * 1.15:F2} {cx + r * 1.15:F2},{cy:F1} {cx:F1},{cy + r * 1.15:F2} {cx - r * 1.15:F2},{cy:F1}" fill="{fill}" {animAttr}><animateTransform attributeName="transform" type="rotate" values="0 {cx:F1} {cy:F1};-45 {cx:F1} {cy:F1};0 {cx:F1} {cy:F1}" dur="{dur:F1}s" begin="{delay:F2}s" repeatCount="indefinite" /><title>{tooltip}</title></polygon>""",
+            _ => $"""<polygon points="{cx:F1},{cy - r * 1.2:F2} {cx + r * 1.15:F2},{cy + r * 0.95:F2} {cx - r * 1.15:F2},{cy + r * 0.95:F2}" fill="{fill}" {animAttr}><animateTransform attributeName="transform" type="rotate" values="0 {cx:F1} {cy:F1};60 {cx:F1} {cy:F1};0 {cx:F1} {cy:F1}" dur="{dur:F1}s" begin="{delay:F2}s" repeatCount="indefinite" /><title>{tooltip}</title></polygon>"""
+        };
+
+        halftoneDotsSvg.AppendLine($"  {shapeMarkup}");
     }
 }
 
@@ -401,7 +415,7 @@ string halftoneSvg = $$"""
   </defs>
   <rect x="0.5" y="0.5" width="899" height="291" rx="24" fill="var(--surface-container-low)" stroke="var(--outline)" />
 
-  <text x="28" y="31" class="mono m3-label">CONTRIBUTION LANDSCAPE · HALFTONE</text>
+  <text x="28" y="31" class="mono m3-label">CONTRIBUTION LANDSCAPE · M3 EXPRESSIVE HALFTONE</text>
   <text x="28" y="72" class="sans m3-num">{{totalYear:N0}}</text>
   <text x="28" y="96" class="sans m3-muted" font-size="14">contributions in the last year</text>
 
@@ -428,7 +442,7 @@ string halftoneSvg = $$"""
   <circle cx="84" cy="268" r="2.6" fill="var(--dot-low)" />
   <circle cx="99" cy="268" r="3.9" fill="var(--dot-mid)" />
   <circle cx="116" cy="268" r="5.3" fill="var(--dot-high)" />
-  <text x="132" y="272" class="mono m3-muted">More · peak {{maxDayCount}}/day · dot size ~ sqrt(commits) · hover any dot</text>
+  <text x="132" y="272" class="mono m3-muted">More · peak {{maxDayCount}}/day · M3 shapes &amp; loops · hover any shape</text>
 </svg>
 """;
 await File.WriteAllTextAsync(Path.Combine(outputDir, "04-halftone.svg"), halftoneSvg);
