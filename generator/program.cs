@@ -263,24 +263,26 @@ await File.WriteAllTextAsync(Path.Combine(outputDir, "01-hero.svg"), heroSvg);
 // =========================================================================
 var techItems = new (string Name, string Glyphs)[]
 {
-    // Clean chamfered diamond mark (Dart)
-    ("Dart", """<polygon points="-2,-14 13,-1 13,13 -1,13 -14,1 -14,-11" fill="none" stroke="var(--on-surface)" stroke-width="2" stroke-linejoin="round"/><polyline points="-14,-11 3,5 13,13" fill="none" stroke="var(--on-surface)" stroke-width="1.8" stroke-linejoin="round"/>"""),
-    // Clean dual-ribbon chevron mark (Flutter)
-    ("Flutter", """<polygon points="-1,-14 12,-14 -3,1 12,14 -1,14 -13,1" fill="var(--on-surface)" opacity="0.92"/><polygon points="2,2 12,14 -1,14 -7,8" fill="var(--on-surface-variant)"/>"""),
-    // Bold M3 badge (C#)
-    ("C#", """<rect x="-12" y="-12" width="24" height="24" rx="7" fill="var(--primary)"/><text x="0" y="4" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="var(--on-primary)">C#</text>"""),
-    // Clean geometric A ribbon (Azure)
-    ("Azure", """<polygon points="1,-12 11,11 4,11 -1,1 -10,11 -11,11 -2,-6" fill="var(--on-surface)"/>"""),
-    // Clean frame badge (.NET)
-    (".NET", """<rect x="-14" y="-10" width="28" height="20" rx="6" fill="none" stroke="var(--on-surface)" stroke-width="1.6"/><text x="0" y="3.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="var(--on-surface)">.NET</text>"""),
-    // Clean flame mark (Firebase)
-    ("Firebase", """<path d="M-8,10 L-5,-11 L0,-2 L5,-8 L8,10 L0,13 Z" fill="none" stroke="var(--on-surface)" stroke-width="1.7" stroke-linejoin="round"/><path d="M-4,9 L-2,-3 L0,2 L3,-2 L4,9 Z" fill="var(--on-surface)" opacity="0.8"/>"""),
-    // Database cylinder (SQLite)
-    ("SQLite", """<ellipse cx="0" cy="-8" rx="10" ry="3.8" fill="none" stroke="var(--on-surface)" stroke-width="1.6"/><path d="M-10,-8 V8 C-10,10.8 10,10.8 10,8 V-8" fill="none" stroke="var(--on-surface)" stroke-width="1.6"/><path d="M-10,0 C-10,2.6 10,2.6 10,0" fill="none" stroke="var(--on-surface)" stroke-width="1.6"/>"""),
-    // Clean elephant head & trunk (PostgreSQL)
-    ("PostgreSQL", """<path d="M-9,-1 C-9,-11 1,-14 7,-11 C12,-8 12,-2 9,3 C7,6 6,9 6,14" fill="none" stroke="var(--on-surface)" stroke-width="2" stroke-linecap="round"/><path d="M-8,3 C-12,5 -12,11 -7,12" fill="none" stroke="var(--on-surface)" stroke-width="2" stroke-linecap="round"/><circle cx="-1" cy="-4" r="1.6" fill="var(--on-surface)"/>""")
-};
+    // Angled Dart gem with clipped top-right corner and diagonal inner facet lines
+    ("Dart", """<path d="M-12,-4 L-3,-13 L8,-13 L13,-8 L13,5 L5,13 L-4,13 L-12,5 Z" fill="none" stroke="var(--on-surface)" stroke-width="1.85" stroke-linejoin="round"/><path d="M-12,-4 L4,12 M-3,-13 L13,3 M-4,13 L13,-4" fill="none" stroke="var(--on-surface)" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/>"""),
 
+    // Two angled ribbons slanting upward-right with tonal split between main and accent strokes
+    ("Flutter", """<polygon points="-12,2 4,-14 13,-14 -3,2 13,14 4,14" fill="var(--on-surface)" stroke="var(--on-surface)" stroke-width="1.2" stroke-linejoin="round"/><polygon points="-3,2 4,-5 13,4 4,14" fill="var(--on-surface-variant)" opacity="0.9"/>"""),
+
+    ("C#", """<rect x="-12" y="-12" width="24" height="24" rx="7" fill="var(--primary)"/><text x="0" y="4" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="var(--on-primary)">C#</text>"""),
+
+    // Asymmetrical Azure ribbon: sweeping curved left stroke + taller angled right leg
+    ("Azure", """<path d="M-12,11 C-9,4 -5,-4 1,-13 L6,-13 L-3,6 L5,6 L8,13 L-12,13 Z" fill="var(--on-surface)" stroke="var(--on-surface)" stroke-width="1.2" stroke-linejoin="round"/><path d="M2,-13 L9,-13 L13,13 L6,13 Z" fill="var(--on-surface-variant)" opacity="0.85"/>"""),
+
+    (".NET", """<rect x="-14" y="-10" width="28" height="20" rx="6" fill="none" stroke="var(--on-surface)" stroke-width="1.6"/><text x="0" y="3.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="var(--on-surface)">.NET</text>"""),
+
+    ("Firebase", """<path d="M-8,10 L-5,-11 L0,-2 L5,-8 L8,10 L0,13 Z" fill="none" stroke="var(--on-surface)" stroke-width="1.7" stroke-linejoin="round"/><path d="M-4,9 L-2,-3 L0,2 L3,-2 L4,9 Z" fill="var(--on-surface)" opacity="0.8"/>"""),
+
+    ("SQLite", """<ellipse cx="0" cy="-8" rx="10" ry="3.8" fill="none" stroke="var(--on-surface)" stroke-width="1.6"/><path d="M-10,-8 V8 C-10,10.8 10,10.8 10,8 V-8" fill="none" stroke="var(--on-surface)" stroke-width="1.6"/><path d="M-10,0 C-10,2.6 10,2.6 10,0" fill="none" stroke="var(--on-surface)" stroke-width="1.6"/>"""),
+
+    // Minimalist Slonik elephant head: rounded crown, cheek/ear curve, eye, and curled trunk
+    ("PostgreSQL", """<path d="M-8,12 C-9,7 -10,3 -9,-2 C-9,-9 -3,-13 4,-13 C10,-13 13,-8 12,-2 C11,3 8,6 7,12" fill="none" stroke="var(--on-surface)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/><path d="M-9,-1 C-12,2 -12,7 -8,9 C-6,10 -5,8 -6,6" fill="none" stroke="var(--on-surface)" stroke-width="1.75" stroke-linecap="round"/><path d="M3,-12 C6,-8 6,-2 3,2" fill="none" stroke="var(--on-surface-variant)" stroke-width="1.35" stroke-linecap="round"/><circle cx="7.5" cy="-5.5" r="1.4" fill="var(--on-surface)"/>""")
+};
 var bentoSvg = new StringBuilder();
 for (int i = 0; i < techItems.Length; i++)
 {
