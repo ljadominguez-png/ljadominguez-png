@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Laurence 👋
+![alt text](im_laurence.jpg)
 
 *Building clean cross-platform apps, backend APIs, and intuitive user interfaces.*
 
