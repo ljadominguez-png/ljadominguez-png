@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="linkedin.com/in/dominguez-laurence-jhon-a-1419433b5">
+  <a href="https://linkedin.com/in/dominguez-laurence-jhon-a-1419433b5">
     <img src="https://img.shields.io/badge/LinkedIn-141414?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:dominguezlaurencej@gmail.com">
