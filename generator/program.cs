@@ -241,14 +241,14 @@ await File.WriteAllTextAsync(Path.Combine(outputDir, "01-hero.svg"), heroSvg);
 // =========================================================================
 var techItems = new (string Name, string Glyphs)[]
 {
-    ("Dart", """<polygon points="-2,-15 13,-3 13,14 -3,14 -15,2 -15,-12" fill="none" stroke="var(--text)" stroke-width="2" stroke-linejoin="round"/><polygon points="-2,-15 13,-3 4,4 -10,-9" fill="var(--text)"/>"""),
-    ("Flutter", """<polygon points="-3,-15 11,-15 -5,1 2,8 11,-1 11,1 -5,17 -13,9 -3,-1 -13,-11" fill="var(--text)"/>"""),
-    ("C#", """<rect x="-15" y="-15" width="30" height="30" rx="6" fill="var(--text)"/><text x="0" y="5" text-anchor="middle" class="sans" font-size="14" font-weight="800" fill="var(--bg)">C#</text>"""),
-    ("Azure", """<polygon points="1,-15 14,14 5,14 -2,0 -13,14 -14,14 -3,-8" fill="var(--text)"/>"""),
-    (".NET", """<rect x="-16" y="-12" width="32" height="24" rx="4" fill="none" stroke="var(--text)" stroke-width="1.8"/><text x="0" y="4" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="var(--text)">.NET</text>"""),
-    ("Firebase", """<path d="M-10,13 L-7,-13 L0,-2 L6,-10 L10,13 L0,17 Z" fill="none" stroke="var(--text)" stroke-width="2" stroke-linejoin="round"/><path d="M-5,11 L-3,-4 L0,2 L4,-3 L5,11 Z" fill="var(--text)" opacity="0.85"/>"""),
-    ("SQLite", """<ellipse cx="0" cy="-10" rx="12" ry="4.5" fill="none" stroke="var(--text)" stroke-width="1.8"/><path d="M-12,-10 V10 C-12,13 12,13 12,10 V-10" fill="none" stroke="var(--text)" stroke-width="1.8"/><path d="M-12,0 C-12,3 12,3 12,0" fill="none" stroke="var(--text)" stroke-width="1.8"/>"""),
-    ("PostgreSQL", """<path d="M-11,-3 C-11,-12 -2,-15 4,-12 C10,-10 12,-4 10,2 C9,6 6,8 5,14" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round"/><path d="M-10,2 C-13,4 -13,9 -9,10" fill="none" stroke="var(--text)" stroke-width="2" stroke-linecap="round"/><circle cx="-3" cy="-4" r="1.6" fill="var(--text)"/>""")
+    ("Dart", """<polygon points="0,-12 10,-2 10,11 -2,11 -12,1 -2,-12" fill="none" stroke="var(--text)" stroke-width="1.8" stroke-linejoin="round"/><polygon points="-2,-12 10,-2 3,3 -8,-7" fill="var(--text)"/>"""),
+    ("Flutter", """<polygon points="-2,-12 9,-12 -3,0 9,12 -2,12 -11,3 -11,-3" fill="var(--text)" opacity="0.9"/><polygon points="-1,3 9,12 -2,12 -7,7" fill="var(--muted)"/>"""),
+    ("C#", """<rect x="-12" y="-12" width="24" height="24" rx="5" fill="var(--text)"/><text x="0" y="4" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="var(--bg)">C#</text>"""),
+    ("Azure", """<polygon points="1,-12 11,11 4,11 -1,1 -10,11 -11,11 -2,-6" fill="var(--text)"/>"""),
+    (".NET", """<rect x="-14" y="-10" width="28" height="20" rx="4" fill="none" stroke="var(--text)" stroke-width="1.6"/><text x="0" y="3.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="var(--text)">.NET</text>"""),
+    ("Firebase", """<path d="M-8,10 L-5,-11 L0,-2 L5,-8 L8,10 L0,13 Z" fill="none" stroke="var(--text)" stroke-width="1.7" stroke-linejoin="round"/><path d="M-4,9 L-2,-3 L0,2 L3,-2 L4,9 Z" fill="var(--text)" opacity="0.8"/>"""),
+    ("SQLite", """<ellipse cx="0" cy="-8" rx="10" ry="3.8" fill="none" stroke="var(--text)" stroke-width="1.6"/><path d="M-10,-8 V8 C-10,10.8 10,10.8 10,8 V-8" fill="none" stroke="var(--text)" stroke-width="1.6"/><path d="M-10,0 C-10,2.6 10,2.6 10,0" fill="none" stroke="var(--text)" stroke-width="1.6"/>"""),
+    ("PostgreSQL", """<path d="M-8,-2 C-8,-9 -1,-11 4,-9 C8,-7 9,-3 8,2 C7,5 5,7 4,12" fill="none" stroke="var(--text)" stroke-width="1.7" stroke-linecap="round"/><path d="M-7,2 C-10,4 -10,8 -6,9" fill="none" stroke="var(--text)" stroke-width="1.7" stroke-linecap="round"/><circle cx="-2" cy="-3" r="1.3" fill="var(--text)"/>""")
 };
 
 var bentoSvg = new StringBuilder();
@@ -258,9 +258,8 @@ for (int i = 0; i < techItems.Length; i++)
     int row = i / 4;
     double bx = 28 + (col * 213);
     double by = 52 + (row * 96);
-    double delay = i * 0.06;
-    bentoSvg.AppendLine($"""  <rect x="{bx:F1}" y="{by:F1}" width="201" height="84" rx="8" fill="var(--card-inner)" stroke="var(--border)" class="dot" style="animation-delay:{delay:F2}s" />""");
-    bentoSvg.AppendLine($"""  <g transform="translate({bx + 100.5:F1}, {by + 34:F1})" class="dot" style="animation-delay:{delay + 0.04:F2}s">{techItems[i].Glyphs}</g>""");
+    bentoSvg.AppendLine($"""  <rect x="{bx:F1}" y="{by:F1}" width="201" height="84" rx="8" fill="var(--card-inner)" stroke="var(--border)" />""");
+    bentoSvg.AppendLine($"""  <g transform="translate({bx + 100.5:F1}, {by + 34:F1})">{techItems[i].Glyphs}</g>""");
     bentoSvg.AppendLine($"""  <text x="{bx + 100.5:F1}" y="{by + 69:F1}" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="var(--sub)">{EscapeXml(techItems[i].Name)}</text>""");
 }
 
