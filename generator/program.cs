@@ -260,6 +260,10 @@ Directory.CreateDirectory(Path.GetDirectoryName(Path.GetFullPath(outputPath))!);
 await File.WriteAllTextAsync(outputPath, svg);
 Console.WriteLine($"Generated monochrome halftone card at {outputPath}");
 
+
+static string EscapeXml(string s) =>
+    s.Replace("&", "&amp;").Replace("<", "&lt;").Replace(">", "&gt;").Replace("\"", "&quot;");
+
 // GraphQL DTOs
 record GraphQlResponse([property: JsonPropertyName("data")] DataNode Data);
 record DataNode([property: JsonPropertyName("user")] UserNode User);
@@ -285,6 +289,3 @@ record LanguageEdge(
     [property: JsonPropertyName("node")] LanguageNode Node
 );
 record LanguageNode([property: JsonPropertyName("name")] string Name);
-
-static string EscapeXml(string s) =>
-    s.Replace("&", "&amp;").Replace("<", "&lt;").Replace(">", "&gt;").Replace("\"", "&quot;");
