@@ -54,7 +54,6 @@ var user = root.Data.User;
 var weeks = user.ContributionsCollection.ContributionCalendar.Weeks;
 var totalContributions = user.ContributionsCollection.ContributionCalendar.TotalContributions;
 
-// Flatten days for streak calculation & max scaling
 var allDays = weeks.SelectMany(w => w.ContributionDays).OrderBy(d => d.Date).ToList();
 int maxCount = Math.Max(1, allDays.Max(d => d.ContributionCount));
 
@@ -71,14 +70,13 @@ foreach (var day in allDays)
         running = 0;
     }
 }
-// Current streak (allowing today to be 0 if not committed yet)
+
 for (int i = allDays.Count - 1; i >= 0; i--)
 {
     if (allDays[i].ContributionCount > 0) currentStreak++;
     else if (i < allDays.Count - 1) break;
 }
 
-// Aggregate languages (excluding Python & Java)
 var excluded = new HashSet<string>(StringComparer.OrdinalIgnoreCase) { "Java", "Python", "Jupyter Notebook" };
 var langBytes = new Dictionary<string, long>(StringComparer.OrdinalIgnoreCase);
 
@@ -97,7 +95,6 @@ var topLangs = langBytes
     .ToList();
 long totalLangBytes = Math.Max(1, topLangs.Sum(kv => kv.Value));
 
-// Build Halftone Contribution Dots (53 cols x 7 rows)
 var halftoneSvg = new StringBuilder();
 double startX = 36, startY = 365;
 double colSpacing = 15.8, rowSpacing = 15.5;
@@ -123,7 +120,6 @@ for (int w = 0; w < weeks.Count; w++)
     }
 }
 
-// Build Monochrome Segmented Language Bar
 var langBarSvg = new StringBuilder();
 var langLegendSvg = new StringBuilder();
 string[] monoShades = ["#FFFFFF", "#B5B5B5", "#7A7A7A", "#4D4D4D", "#2E2E2E"];
@@ -149,7 +145,6 @@ for (int i = 0; i < topLangs.Count; i++)
     legendX += 155;
 }
 
-// Tech Pills
 string[] stack = ["Dart", "Flutter", "C#", "Azure", "SQLite", "PostgreSQL"];
 var pillsSvg = new StringBuilder();
 double pillX = 36;
@@ -164,7 +159,6 @@ foreach (var tech in stack)
 string svg = $$"""
 <svg width="900" height="595" viewBox="0 0 900 595" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <!-- Subtle halftone dot background texture -->
     <pattern id="halftoneBg" width="10" height="10" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="0.7" fill="#1C1C1C" />
     </pattern>
@@ -184,27 +178,21 @@ string svg = $$"""
     </style>
   </defs>
 
-  <!-- Base Frame -->
   <rect width="900" height="595" rx="12" fill="#0B0B0B" />
   <rect x="0.5" y="0.5" width="899" height="594" rx="11.5" stroke="#242424" />
 
-  <!-- Top Hero Card -->
   <rect x="16" y="16" width="868" height="226" rx="8" fill="#101010" stroke="#222222" />
   <rect x="16" y="16" width="868" height="226" rx="8" fill="url(#halftoneBg)" />
 
-  <!-- Status Pill -->
   <circle cx="42" cy="48" r="4" fill="#FFFFFF" />
   <text x="54" y="52" class="mono muted">open for collaboration · freelancing · internships</text>
 
-  <!-- Name & Bio -->
   <text x="36" y="102" class="sans title">Laurence Dominguez</text>
   <text x="36" y="130" class="sans subtitle">Cross-Platform Mobile &amp; Backend Developer</text>
   <text x="36" y="154" class="sans bio">Offline-first apps with Flutter &amp; Dart · Scalable APIs with C# &amp; Azure</text>
 
-  <!-- Tech Stack Pills -->
 {{pillsSvg}}
 
-  <!-- Monochrome Code Window (profile.cs) -->
   <rect x="542" y="34" width="322" height="188" rx="6" fill="#0A0A0A" stroke="#262626" />
   <line x1="542" y1="60" x2="864" y2="60" stroke="#1E1E1E" />
   <circle cx="558" cy="47" r="3.5" fill="#525252" />
@@ -233,23 +221,19 @@ string svg = $$"""
   <text x="556" y="190" class="mono code-dim">7</text>
   <text x="574" y="190" class="mono code"><tspan class="code-hi">await</tspan> ShipAsync(me);</text>
 
-  <!-- Halftone Contribution Matrix Card -->
   <rect x="16" y="256" width="868" height="240" rx="8" fill="#101010" stroke="#222222" />
 
   <text x="36" y="286" class="mono eyebrow">01 — CONTRIBUTION MATRIX (HALFTONE)</text>
   <text x="864" y="286" text-anchor="end" class="mono muted">@{username}</text>
 
-  <!-- Metrics Header -->
   <text x="36" y="328" class="sans stat-num">{totalContributions:N0}</text>
   <text x="115" y="328" class="mono muted">contributions in the last year</text>
 
   <text x="560" y="328" class="mono pill">CURRENT STREAK: <tspan class="code-hi">{currentStreak}d</tspan></text>
   <text x="720" y="328" class="mono pill">LONGEST: <tspan class="code-hi">{longestStreak}d</tspan></text>
 
-  <!-- Halftone Dot Grid -->
 {{halftoneSvg}}
 
-  <!-- Bottom Language Distribution Card -->
   <rect x="16" y="510" width="868" height="69" rx="8" fill="#101010" stroke="#222222" />
 {{langBarSvg}}
 {{langLegendSvg}}
@@ -260,11 +244,9 @@ Directory.CreateDirectory(Path.GetDirectoryName(Path.GetFullPath(outputPath))!);
 await File.WriteAllTextAsync(outputPath, svg);
 Console.WriteLine($"Generated monochrome halftone card at {outputPath}");
 
-
 static string EscapeXml(string s) =>
     s.Replace("&", "&amp;").Replace("<", "&lt;").Replace(">", "&gt;").Replace("\"", "&quot;");
 
-// GraphQL DTOs
 record GraphQlResponse([property: JsonPropertyName("data")] DataNode Data);
 record DataNode([property: JsonPropertyName("user")] UserNode User);
 record UserNode(
