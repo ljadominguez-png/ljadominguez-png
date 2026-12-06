@@ -3,6 +3,7 @@
   "cards": [
     "hero",
     "socials",
+    "stack",
     "stats",
     "3d",
     "languages"
@@ -22,16 +23,26 @@
         "firebase"
       ],
       "status": "open for collaboration, <Freelancing, Internship>",
-      "statusColor": "accentB",
-      "codeLanguage": "Dart",
-      "codeFile": "profile.cs"
+      "statusColor": "accentB"
     },
     "socials": {
       "links": {
         "linkedin": "linkedin.com/in/dominguez-laurence-jhon-a-1419433b5",
         "email": "dominguezlaurencej@gmail.com"
-      },
-      "auto": false
+      }
+    },
+    "stack": {
+      "icons": [
+        "Dart",
+        "Flutter",
+        "C#",
+        "Azure",
+        ".net",
+        "Firebase",
+        "Sqlite",
+        "PostgreSql"
+      ],
+      "perRow": 4
     },
     "stats": {
       "hideTitle": true
