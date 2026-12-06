@@ -35,8 +35,8 @@ I'm a Computer Science student exploring the intersection of clean software arch
 
 
 ---
-### Contributions City
+### Contributions Skyline
 
 <p align="center">
-  <img src="./city/contribution-city.svg" alt="GitHub Contribution City" />
+  <img src="./profile-3d-contrib/profile-night-green.svg" alt="GitHub Contributions Skyline" />
 </p>
