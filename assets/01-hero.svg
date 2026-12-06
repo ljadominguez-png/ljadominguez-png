@@ -54,7 +54,6 @@
       .code-dim { font-size: 12px; fill: var(--on-surface-variant); opacity: 0.6; }
       .code-hi { font-size: 12px; fill: var(--on-surface); font-weight: 700; }
 
-      /* Mobile Auto-Scaler for narrow viewports */
       @media (max-width: 600px) {
         .m3-headline { font-size: 42px; }
         .m3-title { font-size: 18px; }
@@ -67,7 +66,6 @@
         .code, .code-dim, .code-hi { font-size: 13.5px; }
       }
 
-      /* M3 Expressive Looping Keyframes */
       @keyframes expPulse {
         0%, 100% { opacity: 1; }
         50% { opacity: 0.28; }
@@ -80,7 +78,7 @@
         0%, 100% { fill: var(--surface-container); }
         50% { fill: var(--surface-container-high); }
       }
-      @keyframes expDotWave {
+      @keyframes expShapeLoop {
         0%, 100% { opacity: 1; }
         50% { opacity: 0.42; }
       }
@@ -92,14 +90,13 @@
       .exp-pulse { animation: expPulse 2.4s cubic-bezier(0.34, 1.45, 0.64, 1.0) infinite; }
       .exp-caret { animation: expCaret 1.05s steps(1) infinite; }
       .exp-tile { animation: expSurfaceShift 3.2s cubic-bezier(0.34, 1.45, 0.64, 1.0) infinite; }
-      .exp-dot { animation: expDotWave 2.8s cubic-bezier(0.34, 1.45, 0.64, 1.0) infinite; }
+      .exp-shape-loop { animation: expShapeLoop 2.6s cubic-bezier(0.34, 1.45, 0.64, 1.0) infinite; }
       .exp-bar { animation: expBarWave 3.0s cubic-bezier(0.34, 1.45, 0.64, 1.0) infinite; }
     </style>
   </defs>
   <rect x="0.5" y="0.5" width="899" height="251" rx="24" fill="var(--surface-container-low)" stroke="var(--outline)" />
   <rect x="1" y="1" width="898" height="250" rx="23.5" fill="url(#expHalftoneBg)" />
 
-  <!-- Expressive Stadium Status Pill -->
   <rect x="34" y="26" width="356" height="26" rx="13" fill="var(--surface-container)" stroke="var(--outline-variant)" />
   <circle cx="49" cy="39" r="4.2" fill="var(--primary)" class="exp-pulse" />
   <text x="62" y="43" class="mono m3-muted">open for collaboration · freelancing · internship</text>
@@ -122,7 +119,6 @@
   <text x="462.9" y="209" text-anchor="middle" class="mono m3-chip-txt">PostgreSQL</text>
 
 
-  <!-- Expressive Code Container -->
   <rect x="544" y="26" width="324" height="196" rx="18" fill="var(--surface)" stroke="var(--outline)" />
   <rect x="545" y="27" width="322" height="30" rx="17.5" fill="var(--surface-container)" />
   <circle cx="563" cy="42" r="3.8" fill="var(--primary)" />
