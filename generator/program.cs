@@ -322,14 +322,14 @@ string statsSvg = $$"""
   </defs>
   <rect x="0.5" y="0.5" width="899" height="239" rx="12" fill="var(--card)" stroke="var(--border)" />
 
-  <text x="28" y="58" class="sans big-num">{totalYear:N0} <tspan class="sans muted" font-size="14" font-weight="400">contributions</tspan></text>
+  <text x="28" y="58" class="sans big-num">{{totalYear:N0}} <tspan class="sans muted" font-size="14" font-weight="400">contributions</tspan></text>
 {{miniCardsSvg}}
 
-  <text x="866" y="42" text-anchor="end" class="mono" font-size="10" fill="var(--muted)">peak {maxWeek}</text>
-  <line x1="468" y1="{chartBottom - ((avgPerWeek / maxWeek) * chartH):F1}" x2="866" y2="{chartBottom - ((avgPerWeek / maxWeek) * chartH):F1}" stroke="var(--border)" stroke-dasharray="3 3" />
+  <text x="866" y="42" text-anchor="end" class="mono" font-size="10" fill="var(--muted)">peak {{maxWeek}}</text>
+  <line x1="468" y1="{{chartBottom - ((avgPerWeek / maxWeek) * chartH):F1}}" x2="866" y2="{{chartBottom - ((avgPerWeek / maxWeek) * chartH):F1}}" stroke="var(--border)" stroke-dasharray="3 3" />
 {{weeklyBarsSvg}}
   <text x="468" y="224" class="mono" font-size="10" fill="var(--muted)">12 months ago</text>
-  <text x="667" y="224" text-anchor="middle" class="mono" font-size="10" fill="var(--muted)">— avg {Math.Round(avgPerWeek)} / week —</text>
+  <text x="667" y="224" text-anchor="middle" class="mono" font-size="10" fill="var(--muted)">— avg {{Math.Round(avgPerWeek)}} / week —</text>
   <text x="866" y="224" text-anchor="end" class="mono" font-size="10" fill="var(--muted)">now</text>
 </svg>
 """;
@@ -371,24 +371,24 @@ string halftoneSvg = $$"""
   <rect x="0.5" y="0.5" width="899" height="283" rx="12" fill="var(--card)" stroke="var(--border)" />
 
   <text x="28" y="32" class="mono eyebrow">CONTRIBUTION LANDSCAPE · HALFTONE</text>
-  <text x="28" y="68" class="sans big-num">{totalYear:N0} <tspan class="sans muted" font-size="14" font-weight="400">contributions in the last year</tspan></text>
+  <text x="28" y="68" class="sans big-num">{{totalYear:N0}} <tspan class="sans muted" font-size="14" font-weight="400">contributions in the last year</tspan></text>
 
   <!-- Right 2x2 Summary Metrics -->
-  <text x="560" y="32" class="mono" font-size="9.5" fill="var(--muted)">BEST DAY</text>
-  <text x="560" y="50" class="sans stat-val">{bestDay.ContributionCount}</text>
-  <text x="560" y="63" class="mono" font-size="9.5" fill="var(--muted)">{EscapeXml(bestDayLabel)}</text>
+  <text x="556" y="32" class="mono" font-size="9.5" fill="var(--muted)">BEST DAY</text>
+  <text x="556" y="50" class="sans stat-val">{{bestDay.ContributionCount}}</text>
+  <text x="556" y="63" class="mono" font-size="9.5" fill="var(--muted)">{{EscapeXml(bestDayLabel)}}</text>
 
-  <text x="720" y="32" class="mono" font-size="9.5" fill="var(--muted)">BUSIEST MONTH</text>
-  <text x="720" y="50" class="sans stat-val">{EscapeXml(busiestMonthTitle)}</text>
-  <text x="720" y="63" class="mono" font-size="9.5" fill="var(--muted)">{busiestMonthCount} contributions</text>
+  <text x="716" y="32" class="mono" font-size="9.5" fill="var(--muted)">BUSIEST MONTH</text>
+  <text x="716" y="50" class="sans stat-val">{{EscapeXml(busiestMonthTitle)}}</text>
+  <text x="716" y="63" class="mono" font-size="9.5" fill="var(--muted)">{{busiestMonthCount}} contributions</text>
 
-  <text x="560" y="84" class="mono" font-size="9.5" fill="var(--muted)">FAVOURITE WEEKDAY</text>
-  <text x="560" y="102" class="sans stat-val">{favWeekdayName}</text>
-  <text x="560" y="114" class="mono" font-size="9.5" fill="var(--muted)">{favWeekdayCount} contributions</text>
+  <text x="556" y="84" class="mono" font-size="9.5" fill="var(--muted)">FAVOURITE WEEKDAY</text>
+  <text x="556" y="102" class="sans stat-val">{{favWeekdayName}}</text>
+  <text x="556" y="114" class="mono" font-size="9.5" fill="var(--muted)">{{favWeekdayCount}} contributions</text>
 
-  <text x="720" y="84" class="mono" font-size="9.5" fill="var(--muted)">ACTIVE DAYS</text>
-  <text x="720" y="102" class="sans stat-val">{activeDays}</text>
-  <text x="720" y="114" class="mono" font-size="9.5" fill="var(--muted)">of {allDays.Count} · {activePct}%</text>
+  <text x="716" y="84" class="mono" font-size="9.5" fill="var(--muted)">ACTIVE DAYS</text>
+  <text x="716" y="102" class="sans stat-val">{{activeDays}}</text>
+  <text x="716" y="114" class="mono" font-size="9.5" fill="var(--muted)">of {{allDays.Count}} · {{activePct}}%</text>
 
   <!-- 53x7 Halftone Matrix -->
 {{halftoneDotsSvg}}
@@ -399,7 +399,7 @@ string halftoneSvg = $$"""
   <circle cx="78" cy="260" r="2.5" fill="var(--dot-low)" />
   <circle cx="92" cy="260" r="3.8" fill="var(--dot-mid)" />
   <circle cx="108" cy="260" r="5.2" fill="var(--dot-high)" />
-  <text x="122" y="264" class="mono" font-size="10" fill="var(--muted)">More · peak {maxDayCount}/day · dot radius ∝ √contributions · hover any dot for date</text>
+  <text x="122" y="264" class="mono" font-size="10" fill="var(--muted)">More · peak {{maxDayCount}}/day · dot radius ∝ √contributions · hover any dot for date</text>
 </svg>
 """;
 await File.WriteAllTextAsync(Path.Combine(outputDir, "04-halftone.svg"), halftoneSvg);
