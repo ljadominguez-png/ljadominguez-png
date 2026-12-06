@@ -2,6 +2,7 @@ using System.Net.Http.Headers;
 using System.Text;
 using System.Text.Json;
 using System.Text.Json.Serialization;
+using System.Text.RegularExpressions;
 
 var token = Environment.GetEnvironmentVariable("GITHUB_TOKEN")
     ?? throw new InvalidOperationException("GITHUB_TOKEN is required.");
@@ -10,8 +11,12 @@ var outputDir = args.Length > 0 ? args[0] : "../assets";
 Directory.CreateDirectory(outputDir);
 
 using var http = new HttpClient();
-http.DefaultRequestHeaders.UserAgent.Add(new ProductInfoHeaderValue("M3ExpressiveMonoGen", "4.1"));
+http.DefaultRequestHeaders.UserAgent.Add(new ProductInfoHeaderValue("M3ExpressiveMonoGen", "4.2"));
 http.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Bearer", token);
+
+// Separate client without GitHub auth header for fetching public icons
+using var iconHttp = new HttpClient { Timeout = TimeSpan.FromSeconds(10) };
+iconHttp.DefaultRequestHeaders.UserAgent.Add(new ProductInfoHeaderValue("M3ExpressiveMonoGen", "4.2"));
 
 const string query = """
 query($login: String!) {
@@ -180,7 +185,7 @@ const string M3ExpressiveStyles = """
         0%, 100% { fill: var(--surface-container); }
         50% { fill: var(--surface-container-high); }
       }
-      @keyframes expShapeLoop {
+      @keyframes expDotWave {
         0%, 100% { opacity: 1; }
         50% { opacity: 0.42; }
       }
@@ -192,7 +197,7 @@ const string M3ExpressiveStyles = """
       .exp-pulse { animation: expPulse 2.4s cubic-bezier(0.34, 1.45, 0.64, 1.0) infinite; }
       .exp-caret { animation: expCaret 1.05s steps(1) infinite; }
       .exp-tile { animation: expSurfaceShift 3.2s cubic-bezier(0.34, 1.45, 0.64, 1.0) infinite; }
-      .exp-shape-loop { animation: expShapeLoop 2.6s cubic-bezier(0.34, 1.45, 0.64, 1.0) infinite; }
+      .exp-dot { animation: expDotWave 2.6s cubic-bezier(0.34, 1.45, 0.64, 1.0) infinite; }
       .exp-bar { animation: expBarWave 3.0s cubic-bezier(0.34, 1.45, 0.64, 1.0) infinite; }
     </style>
 """;
@@ -260,40 +265,35 @@ await File.WriteAllTextAsync(Path.Combine(outputDir, "01-hero.svg"), heroSvg);
 
 // =========================================================================
 // 2. M3 EXPRESSIVE TECH STACK BENTO (02-tech-stack.svg)
+// Fetches official 24x24 Simple Icons online with local fallbacks
 // =========================================================================
-var techItems = new (string Name, string Glyphs)[]
+var techStack = new (string Name, string Slug, string Fallback24)[]
 {
-    // Angled Dart gem with clipped top-right corner and diagonal inner facet lines
-    ("Dart", """<path d="M-12,-4 L-3,-13 L8,-13 L13,-8 L13,5 L5,13 L-4,13 L-12,5 Z" fill="none" stroke="var(--on-surface)" stroke-width="1.85" stroke-linejoin="round"/><path d="M-12,-4 L4,12 M-3,-13 L13,3 M-4,13 L13,-4" fill="none" stroke="var(--on-surface)" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/>"""),
-
-    // Two angled ribbons slanting upward-right with tonal split between main and accent strokes
-    ("Flutter", """<polygon points="-12,2 4,-14 13,-14 -3,2 13,14 4,14" fill="var(--on-surface)" stroke="var(--on-surface)" stroke-width="1.2" stroke-linejoin="round"/><polygon points="-3,2 4,-5 13,4 4,14" fill="var(--on-surface-variant)" opacity="0.9"/>"""),
-
-    ("C#", """<rect x="-12" y="-12" width="24" height="24" rx="7" fill="var(--primary)"/><text x="0" y="4" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="var(--on-primary)">C#</text>"""),
-
-    // Asymmetrical Azure ribbon: sweeping curved left stroke + taller angled right leg
-    ("Azure", """<path d="M-12,11 C-9,4 -5,-4 1,-13 L6,-13 L-3,6 L5,6 L8,13 L-12,13 Z" fill="var(--on-surface)" stroke="var(--on-surface)" stroke-width="1.2" stroke-linejoin="round"/><path d="M2,-13 L9,-13 L13,13 L6,13 Z" fill="var(--on-surface-variant)" opacity="0.85"/>"""),
-
-    (".NET", """<rect x="-14" y="-10" width="28" height="20" rx="6" fill="none" stroke="var(--on-surface)" stroke-width="1.6"/><text x="0" y="3.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="var(--on-surface)">.NET</text>"""),
-
-    ("Firebase", """<path d="M-8,10 L-5,-11 L0,-2 L5,-8 L8,10 L0,13 Z" fill="none" stroke="var(--on-surface)" stroke-width="1.7" stroke-linejoin="round"/><path d="M-4,9 L-2,-3 L0,2 L3,-2 L4,9 Z" fill="var(--on-surface)" opacity="0.8"/>"""),
-
-    ("SQLite", """<ellipse cx="0" cy="-8" rx="10" ry="3.8" fill="none" stroke="var(--on-surface)" stroke-width="1.6"/><path d="M-10,-8 V8 C-10,10.8 10,10.8 10,8 V-8" fill="none" stroke="var(--on-surface)" stroke-width="1.6"/><path d="M-10,0 C-10,2.6 10,2.6 10,0" fill="none" stroke="var(--on-surface)" stroke-width="1.6"/>"""),
-
-    // Minimalist Slonik elephant head: rounded crown, cheek/ear curve, eye, and curled trunk
-    ("PostgreSQL", """<path d="M-8,12 C-9,7 -10,3 -9,-2 C-9,-9 -3,-13 4,-13 C10,-13 13,-8 12,-2 C11,3 8,6 7,12" fill="none" stroke="var(--on-surface)" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/><path d="M-9,-1 C-12,2 -12,7 -8,9 C-6,10 -5,8 -6,6" fill="none" stroke="var(--on-surface)" stroke-width="1.75" stroke-linecap="round"/><path d="M3,-12 C6,-8 6,-2 3,2" fill="none" stroke="var(--on-surface-variant)" stroke-width="1.35" stroke-linecap="round"/><circle cx="7.5" cy="-5.5" r="1.4" fill="var(--on-surface)"/>""")
+    ("Dart", "dart", """<polygon points="11,1 22,10 22,22 10,22 1,13 11,1" fill="none" stroke="var(--on-surface)" stroke-width="1.8" stroke-linejoin="round"/>"""),
+    ("Flutter", "flutter", """<polygon points="13,1 22,1 9,14 22,23 13,23 3,13" fill="var(--on-surface)"/>"""),
+    ("C#", "csharp", """<rect x="2" y="2" width="20" height="20" rx="6" fill="var(--primary)"/><text x="12" y="16" text-anchor="middle" class="sans" font-size="10.5" font-weight="800" fill="var(--on-primary)">C#</text>"""),
+    ("Azure", "microsoftazure", """<path d="M2,20 L11,3 L15,3 L8,16 L15,16 L18,22 L2,22 Z M12,3 L18,3 L22,22 L16,22 Z" fill="var(--on-surface)"/>"""),
+    (".NET", "dotnet", """<rect x="1" y="4" width="22" height="16" rx="5" fill="none" stroke="var(--on-surface)" stroke-width="1.6"/><text x="12" y="15" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="var(--on-surface)">.NET</text>"""),
+    ("Firebase", "firebase", """<path d="M5,20 L8,3 L12,10 L16,5 L19,20 L12,23 Z" fill="none" stroke="var(--on-surface)" stroke-width="1.7" stroke-linejoin="round"/>"""),
+    ("SQLite", "sqlite", """<ellipse cx="12" cy="6" rx="8" ry="3" fill="none" stroke="var(--on-surface)" stroke-width="1.6"/><path d="M4,6 V18 C4,20.2 20,20.2 20,18 V6 M4,12 C4,14.2 20,14.2 20,12" fill="none" stroke="var(--on-surface)" stroke-width="1.6"/>"""),
+    ("PostgreSQL", "postgresql", """<circle cx="12" cy="12" r="9" fill="none" stroke="var(--on-surface)" stroke-width="1.7"/>""")
 };
+
 var bentoSvg = new StringBuilder();
-for (int i = 0; i < techItems.Length; i++)
+for (int i = 0; i < techStack.Length; i++)
 {
+    var (name, slug, fallback) = techStack[i];
+    string glyph = await FetchSimpleIconGlyphAsync(iconHttp, slug, fallback);
+
     int col = i % 4;
     int row = i / 4;
     double bx = 28 + (col * 213);
     double by = 52 + (row * 96);
     double delay = i * 0.22;
+
     bentoSvg.AppendLine($"""  <rect x="{bx:F1}" y="{by:F1}" width="201" height="84" rx="16" fill="var(--surface-container)" class="exp-tile" style="animation-delay:{delay:F2}s" />""");
-    bentoSvg.AppendLine($"""  <g transform="translate({bx + 100.5:F1}, {by + 34:F1})">{techItems[i].Glyphs}</g>""");
-    bentoSvg.AppendLine($"""  <text x="{bx + 100.5:F1}" y="{by + 69:F1}" text-anchor="middle" class="sans m3-chip-txt">{EscapeXml(techItems[i].Name)}</text>""");
+    bentoSvg.AppendLine($"""  <g transform="translate({bx + 100.5:F1}, {by + 34:F1}) scale(1.12) translate(-12, -12)" fill="var(--on-surface)">{glyph}</g>""");
+    bentoSvg.AppendLine($"""  <text x="{bx + 100.5:F1}" y="{by + 69:F1}" text-anchor="middle" class="sans m3-chip-txt">{EscapeXml(name)}</text>""");
 }
 
 string techSvg = $$"""
@@ -503,6 +503,29 @@ Console.WriteLine("Successfully generated all 5 M3 Expressive monochrome SVGs.")
 
 static string EscapeXml(string s) =>
     s.Replace("&", "&amp;").Replace("<", "&lt;").Replace(">", "&gt;").Replace("\"", "&quot;");
+
+static async Task<string> FetchSimpleIconGlyphAsync(HttpClient client, string slug, string fallback24)
+{
+    try
+    {
+        var svg = await client.GetStringAsync($"https://cdn.simpleicons.org/{slug}");
+        int start = svg.IndexOf('>');
+        int end = svg.LastIndexOf("</svg>", StringComparison.OrdinalIgnoreCase);
+        if (start >= 0 && end > start)
+        {
+            var inner = svg[(start + 1)..end].Trim();
+            // Strip any hardcoded fill so the parent <g fill="var(--on-surface)"> controls monochrome theming
+            inner = Regex.Replace(inner, @"\sfill=""[^""]*""", string.Empty, RegexOptions.IgnoreCase);
+            return inner;
+        }
+    }
+    catch (Exception ex)
+    {
+        Console.WriteLine($"Simple Icons fetch fallback for '{slug}': {ex.Message}");
+    }
+
+    return fallback24;
+}
 
 record GraphQlResponse([property: JsonPropertyName("data")] DataNode Data);
 record DataNode([property: JsonPropertyName("user")] UserNode User);
