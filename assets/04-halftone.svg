@@ -72,11 +72,11 @@
   <rect x="0.5" y="0.5" width="899" height="283" rx="12" fill="var(--card)" stroke="var(--border)" />
 
   <text x="28" y="32" class="mono eyebrow">CONTRIBUTION LANDSCAPE · HALFTONE</text>
-  <text x="28" y="68" class="sans big-num">174 <tspan class="sans muted" font-size="14" font-weight="400">contributions in the last year</tspan></text>
+  <text x="28" y="68" class="sans big-num">176 <tspan class="sans muted" font-size="14" font-weight="400">contributions in the last year</tspan></text>
 
   <!-- Right 2x2 Summary Metrics -->
   <text x="556" y="32" class="mono" font-size="9.5" fill="var(--muted)">BEST DAY</text>
-  <text x="556" y="50" class="sans stat-val">23</text>
+  <text x="556" y="50" class="sans stat-val">25</text>
   <text x="556" y="63" class="mono" font-size="9.5" fill="var(--muted)">Dec 6, 2026</text>
 
   <text x="716" y="32" class="mono" font-size="9.5" fill="var(--muted)">BUSIEST MONTH</text>
@@ -85,7 +85,7 @@
 
   <text x="556" y="84" class="mono" font-size="9.5" fill="var(--muted)">FAVOURITE WEEKDAY</text>
   <text x="556" y="102" class="sans stat-val">Sunday</text>
-  <text x="556" y="114" class="mono" font-size="9.5" fill="var(--muted)">52 contributions</text>
+  <text x="556" y="114" class="mono" font-size="9.5" fill="var(--muted)">54 contributions</text>
 
   <text x="716" y="84" class="mono" font-size="9.5" fill="var(--muted)">ACTIVE DAYS</text>
   <text x="716" y="102" class="sans stat-val">70</text>
@@ -162,9 +162,9 @@
   <circle cx="179.1" cy="192.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.19s"><title>2026-02-12: 0 contributions</title></circle>
   <circle cx="179.1" cy="208.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.21s"><title>2026-02-13: 0 contributions</title></circle>
   <circle cx="179.1" cy="225.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.23s"><title>2026-02-14: 0 contributions</title></circle>
-  <circle cx="195.0" cy="126.0" r="3.88" fill="var(--dot-low)" class="dot" style="animation-delay:0.12s"><title>2026-02-15: 4 contributions</title></circle>
-  <circle cx="195.0" cy="142.5" r="4.24" fill="var(--dot-mid)" class="dot" style="animation-delay:0.14s"><title>2026-02-16: 6 contributions</title></circle>
-  <circle cx="195.0" cy="159.0" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.16s"><title>2026-02-17: 1 contributions</title></circle>
+  <circle cx="195.0" cy="126.0" r="3.82" fill="var(--dot-low)" class="dot" style="animation-delay:0.12s"><title>2026-02-15: 4 contributions</title></circle>
+  <circle cx="195.0" cy="142.5" r="4.16" fill="var(--dot-low)" class="dot" style="animation-delay:0.14s"><title>2026-02-16: 6 contributions</title></circle>
+  <circle cx="195.0" cy="159.0" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.16s"><title>2026-02-17: 1 contributions</title></circle>
   <circle cx="195.0" cy="175.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.18s"><title>2026-02-18: 0 contributions</title></circle>
   <circle cx="195.0" cy="192.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.20s"><title>2026-02-19: 0 contributions</title></circle>
   <circle cx="195.0" cy="208.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.22s"><title>2026-02-20: 0 contributions</title></circle>
@@ -178,7 +178,7 @@
   <circle cx="210.9" cy="225.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.25s"><title>2026-02-28: 0 contributions</title></circle>
   <circle cx="226.8" cy="126.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.14s"><title>2026-03-01: 0 contributions</title></circle>
   <circle cx="226.8" cy="142.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.16s"><title>2026-03-02: 0 contributions</title></circle>
-  <circle cx="226.8" cy="159.0" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.18s"><title>2026-03-03: 1 contributions</title></circle>
+  <circle cx="226.8" cy="159.0" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.18s"><title>2026-03-03: 1 contributions</title></circle>
   <circle cx="226.8" cy="175.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.20s"><title>2026-03-04: 0 contributions</title></circle>
   <circle cx="226.8" cy="192.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.22s"><title>2026-03-05: 0 contributions</title></circle>
   <circle cx="226.8" cy="208.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.24s"><title>2026-03-06: 0 contributions</title></circle>
@@ -200,10 +200,10 @@
   <circle cx="274.5" cy="126.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.18s"><title>2026-03-22: 0 contributions</title></circle>
   <circle cx="274.5" cy="142.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.20s"><title>2026-03-23: 0 contributions</title></circle>
   <circle cx="274.5" cy="159.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.22s"><title>2026-03-24: 0 contributions</title></circle>
-  <circle cx="274.5" cy="175.5" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.24s"><title>2026-03-25: 1 contributions</title></circle>
+  <circle cx="274.5" cy="175.5" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.24s"><title>2026-03-25: 1 contributions</title></circle>
   <circle cx="274.5" cy="192.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.26s"><title>2026-03-26: 0 contributions</title></circle>
   <circle cx="274.5" cy="208.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.28s"><title>2026-03-27: 0 contributions</title></circle>
-  <circle cx="274.5" cy="225.0" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.30s"><title>2026-03-28: 1 contributions</title></circle>
+  <circle cx="274.5" cy="225.0" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.30s"><title>2026-03-28: 1 contributions</title></circle>
   <circle cx="290.4" cy="126.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.19s"><title>2026-03-29: 0 contributions</title></circle>
   <circle cx="290.4" cy="142.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.21s"><title>2026-03-30: 0 contributions</title></circle>
   <circle cx="290.4" cy="159.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.23s"><title>2026-03-31: 0 contributions</title></circle>
@@ -246,7 +246,7 @@
   <circle cx="369.9" cy="192.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.33s"><title>2026-05-07: 0 contributions</title></circle>
   <circle cx="369.9" cy="208.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.35s"><title>2026-05-08: 0 contributions</title></circle>
   <circle cx="369.9" cy="225.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.37s"><title>2026-05-09: 0 contributions</title></circle>
-  <circle cx="385.8" cy="126.0" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.26s"><title>2026-05-10: 1 contributions</title></circle>
+  <circle cx="385.8" cy="126.0" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.26s"><title>2026-05-10: 1 contributions</title></circle>
   <circle cx="385.8" cy="142.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.28s"><title>2026-05-11: 0 contributions</title></circle>
   <circle cx="385.8" cy="159.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.30s"><title>2026-05-12: 0 contributions</title></circle>
   <circle cx="385.8" cy="175.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.32s"><title>2026-05-13: 0 contributions</title></circle>
@@ -266,7 +266,7 @@
   <circle cx="417.6" cy="175.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.35s"><title>2026-05-27: 0 contributions</title></circle>
   <circle cx="417.6" cy="192.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.37s"><title>2026-05-28: 0 contributions</title></circle>
   <circle cx="417.6" cy="208.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.39s"><title>2026-05-29: 0 contributions</title></circle>
-  <circle cx="417.6" cy="225.0" r="3.42" fill="var(--dot-low)" class="dot" style="animation-delay:0.41s"><title>2026-05-30: 2 contributions</title></circle>
+  <circle cx="417.6" cy="225.0" r="3.37" fill="var(--dot-low)" class="dot" style="animation-delay:0.41s"><title>2026-05-30: 2 contributions</title></circle>
   <circle cx="433.5" cy="126.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.30s"><title>2026-05-31: 0 contributions</title></circle>
   <circle cx="433.5" cy="142.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.32s"><title>2026-06-01: 0 contributions</title></circle>
   <circle cx="433.5" cy="159.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.34s"><title>2026-06-02: 0 contributions</title></circle>
@@ -318,75 +318,75 @@
   <circle cx="528.9" cy="225.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.49s"><title>2026-07-18: 0 contributions</title></circle>
   <circle cx="544.8" cy="126.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.38s"><title>2026-07-19: 0 contributions</title></circle>
   <circle cx="544.8" cy="142.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.40s"><title>2026-07-20: 0 contributions</title></circle>
-  <circle cx="544.8" cy="159.0" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.42s"><title>2026-07-21: 1 contributions</title></circle>
-  <circle cx="544.8" cy="175.5" r="4.54" fill="var(--dot-mid)" class="dot" style="animation-delay:0.44s"><title>2026-07-22: 8 contributions</title></circle>
-  <circle cx="544.8" cy="192.0" r="3.42" fill="var(--dot-low)" class="dot" style="animation-delay:0.46s"><title>2026-07-23: 2 contributions</title></circle>
-  <circle cx="544.8" cy="208.5" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.48s"><title>2026-07-24: 1 contributions</title></circle>
-  <circle cx="544.8" cy="225.0" r="3.42" fill="var(--dot-low)" class="dot" style="animation-delay:0.50s"><title>2026-07-25: 2 contributions</title></circle>
-  <circle cx="560.7" cy="126.0" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.40s"><title>2026-07-26: 1 contributions</title></circle>
-  <circle cx="560.7" cy="142.5" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.42s"><title>2026-07-27: 1 contributions</title></circle>
-  <circle cx="560.7" cy="159.0" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.44s"><title>2026-07-28: 1 contributions</title></circle>
-  <circle cx="560.7" cy="175.5" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.46s"><title>2026-07-29: 1 contributions</title></circle>
-  <circle cx="560.7" cy="192.0" r="3.42" fill="var(--dot-low)" class="dot" style="animation-delay:0.48s"><title>2026-07-30: 2 contributions</title></circle>
-  <circle cx="560.7" cy="208.5" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.50s"><title>2026-07-31: 1 contributions</title></circle>
-  <circle cx="560.7" cy="225.0" r="3.42" fill="var(--dot-low)" class="dot" style="animation-delay:0.52s"><title>2026-08-01: 2 contributions</title></circle>
-  <circle cx="576.6" cy="126.0" r="3.42" fill="var(--dot-low)" class="dot" style="animation-delay:0.41s"><title>2026-08-02: 2 contributions</title></circle>
-  <circle cx="576.6" cy="142.5" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.43s"><title>2026-08-03: 1 contributions</title></circle>
+  <circle cx="544.8" cy="159.0" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.42s"><title>2026-07-21: 1 contributions</title></circle>
+  <circle cx="544.8" cy="175.5" r="4.45" fill="var(--dot-mid)" class="dot" style="animation-delay:0.44s"><title>2026-07-22: 8 contributions</title></circle>
+  <circle cx="544.8" cy="192.0" r="3.37" fill="var(--dot-low)" class="dot" style="animation-delay:0.46s"><title>2026-07-23: 2 contributions</title></circle>
+  <circle cx="544.8" cy="208.5" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.48s"><title>2026-07-24: 1 contributions</title></circle>
+  <circle cx="544.8" cy="225.0" r="3.37" fill="var(--dot-low)" class="dot" style="animation-delay:0.50s"><title>2026-07-25: 2 contributions</title></circle>
+  <circle cx="560.7" cy="126.0" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.40s"><title>2026-07-26: 1 contributions</title></circle>
+  <circle cx="560.7" cy="142.5" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.42s"><title>2026-07-27: 1 contributions</title></circle>
+  <circle cx="560.7" cy="159.0" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.44s"><title>2026-07-28: 1 contributions</title></circle>
+  <circle cx="560.7" cy="175.5" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.46s"><title>2026-07-29: 1 contributions</title></circle>
+  <circle cx="560.7" cy="192.0" r="3.37" fill="var(--dot-low)" class="dot" style="animation-delay:0.48s"><title>2026-07-30: 2 contributions</title></circle>
+  <circle cx="560.7" cy="208.5" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.50s"><title>2026-07-31: 1 contributions</title></circle>
+  <circle cx="560.7" cy="225.0" r="3.37" fill="var(--dot-low)" class="dot" style="animation-delay:0.52s"><title>2026-08-01: 2 contributions</title></circle>
+  <circle cx="576.6" cy="126.0" r="3.37" fill="var(--dot-low)" class="dot" style="animation-delay:0.41s"><title>2026-08-02: 2 contributions</title></circle>
+  <circle cx="576.6" cy="142.5" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.43s"><title>2026-08-03: 1 contributions</title></circle>
   <circle cx="576.6" cy="159.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.45s"><title>2026-08-04: 0 contributions</title></circle>
   <circle cx="576.6" cy="175.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.47s"><title>2026-08-05: 0 contributions</title></circle>
   <circle cx="576.6" cy="192.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.49s"><title>2026-08-06: 0 contributions</title></circle>
-  <circle cx="576.6" cy="208.5" r="3.67" fill="var(--dot-low)" class="dot" style="animation-delay:0.51s"><title>2026-08-07: 3 contributions</title></circle>
+  <circle cx="576.6" cy="208.5" r="3.62" fill="var(--dot-low)" class="dot" style="animation-delay:0.51s"><title>2026-08-07: 3 contributions</title></circle>
   <circle cx="576.6" cy="225.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.53s"><title>2026-08-08: 0 contributions</title></circle>
-  <circle cx="592.5" cy="126.0" r="3.88" fill="var(--dot-low)" class="dot" style="animation-delay:0.42s"><title>2026-08-09: 4 contributions</title></circle>
-  <circle cx="592.5" cy="142.5" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.44s"><title>2026-08-10: 1 contributions</title></circle>
+  <circle cx="592.5" cy="126.0" r="3.82" fill="var(--dot-low)" class="dot" style="animation-delay:0.42s"><title>2026-08-09: 4 contributions</title></circle>
+  <circle cx="592.5" cy="142.5" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.44s"><title>2026-08-10: 1 contributions</title></circle>
   <circle cx="592.5" cy="159.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.46s"><title>2026-08-11: 0 contributions</title></circle>
   <circle cx="592.5" cy="175.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.48s"><title>2026-08-12: 0 contributions</title></circle>
   <circle cx="592.5" cy="192.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.50s"><title>2026-08-13: 0 contributions</title></circle>
-  <circle cx="592.5" cy="208.5" r="4.40" fill="var(--dot-mid)" class="dot" style="animation-delay:0.52s"><title>2026-08-14: 7 contributions</title></circle>
-  <circle cx="592.5" cy="225.0" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.54s"><title>2026-08-15: 1 contributions</title></circle>
-  <circle cx="608.4" cy="126.0" r="3.42" fill="var(--dot-low)" class="dot" style="animation-delay:0.43s"><title>2026-08-16: 2 contributions</title></circle>
-  <circle cx="608.4" cy="142.5" r="3.42" fill="var(--dot-low)" class="dot" style="animation-delay:0.45s"><title>2026-08-17: 2 contributions</title></circle>
+  <circle cx="592.5" cy="208.5" r="4.31" fill="var(--dot-mid)" class="dot" style="animation-delay:0.52s"><title>2026-08-14: 7 contributions</title></circle>
+  <circle cx="592.5" cy="225.0" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.54s"><title>2026-08-15: 1 contributions</title></circle>
+  <circle cx="608.4" cy="126.0" r="3.37" fill="var(--dot-low)" class="dot" style="animation-delay:0.43s"><title>2026-08-16: 2 contributions</title></circle>
+  <circle cx="608.4" cy="142.5" r="3.37" fill="var(--dot-low)" class="dot" style="animation-delay:0.45s"><title>2026-08-17: 2 contributions</title></circle>
   <circle cx="608.4" cy="159.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.47s"><title>2026-08-18: 0 contributions</title></circle>
-  <circle cx="608.4" cy="175.5" r="3.67" fill="var(--dot-low)" class="dot" style="animation-delay:0.49s"><title>2026-08-19: 3 contributions</title></circle>
-  <circle cx="608.4" cy="192.0" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.51s"><title>2026-08-20: 1 contributions</title></circle>
-  <circle cx="608.4" cy="208.5" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.53s"><title>2026-08-21: 1 contributions</title></circle>
+  <circle cx="608.4" cy="175.5" r="3.62" fill="var(--dot-low)" class="dot" style="animation-delay:0.49s"><title>2026-08-19: 3 contributions</title></circle>
+  <circle cx="608.4" cy="192.0" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.51s"><title>2026-08-20: 1 contributions</title></circle>
+  <circle cx="608.4" cy="208.5" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.53s"><title>2026-08-21: 1 contributions</title></circle>
   <circle cx="608.4" cy="225.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.55s"><title>2026-08-22: 0 contributions</title></circle>
-  <circle cx="624.3" cy="126.0" r="3.42" fill="var(--dot-low)" class="dot" style="animation-delay:0.44s"><title>2026-08-23: 2 contributions</title></circle>
+  <circle cx="624.3" cy="126.0" r="3.37" fill="var(--dot-low)" class="dot" style="animation-delay:0.44s"><title>2026-08-23: 2 contributions</title></circle>
   <circle cx="624.3" cy="142.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.46s"><title>2026-08-24: 0 contributions</title></circle>
   <circle cx="624.3" cy="159.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.48s"><title>2026-08-25: 0 contributions</title></circle>
   <circle cx="624.3" cy="175.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.50s"><title>2026-08-26: 0 contributions</title></circle>
-  <circle cx="624.3" cy="192.0" r="3.42" fill="var(--dot-low)" class="dot" style="animation-delay:0.52s"><title>2026-08-27: 2 contributions</title></circle>
+  <circle cx="624.3" cy="192.0" r="3.37" fill="var(--dot-low)" class="dot" style="animation-delay:0.52s"><title>2026-08-27: 2 contributions</title></circle>
   <circle cx="624.3" cy="208.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.54s"><title>2026-08-28: 0 contributions</title></circle>
   <circle cx="624.3" cy="225.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.56s"><title>2026-08-29: 0 contributions</title></circle>
   <circle cx="640.2" cy="126.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.46s"><title>2026-08-30: 0 contributions</title></circle>
   <circle cx="640.2" cy="142.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.48s"><title>2026-08-31: 0 contributions</title></circle>
   <circle cx="640.2" cy="159.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.50s"><title>2026-09-01: 0 contributions</title></circle>
   <circle cx="640.2" cy="175.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.52s"><title>2026-09-02: 0 contributions</title></circle>
-  <circle cx="640.2" cy="192.0" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.54s"><title>2026-09-03: 1 contributions</title></circle>
-  <circle cx="640.2" cy="208.5" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.56s"><title>2026-09-04: 1 contributions</title></circle>
-  <circle cx="640.2" cy="225.0" r="3.88" fill="var(--dot-low)" class="dot" style="animation-delay:0.58s"><title>2026-09-05: 4 contributions</title></circle>
-  <circle cx="656.1" cy="126.0" r="4.07" fill="var(--dot-low)" class="dot" style="animation-delay:0.47s"><title>2026-09-06: 5 contributions</title></circle>
-  <circle cx="656.1" cy="142.5" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.49s"><title>2026-09-07: 1 contributions</title></circle>
+  <circle cx="640.2" cy="192.0" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.54s"><title>2026-09-03: 1 contributions</title></circle>
+  <circle cx="640.2" cy="208.5" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.56s"><title>2026-09-04: 1 contributions</title></circle>
+  <circle cx="640.2" cy="225.0" r="3.82" fill="var(--dot-low)" class="dot" style="animation-delay:0.58s"><title>2026-09-05: 4 contributions</title></circle>
+  <circle cx="656.1" cy="126.0" r="4.00" fill="var(--dot-low)" class="dot" style="animation-delay:0.47s"><title>2026-09-06: 5 contributions</title></circle>
+  <circle cx="656.1" cy="142.5" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.49s"><title>2026-09-07: 1 contributions</title></circle>
   <circle cx="656.1" cy="159.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.51s"><title>2026-09-08: 0 contributions</title></circle>
   <circle cx="656.1" cy="175.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.53s"><title>2026-09-09: 0 contributions</title></circle>
-  <circle cx="656.1" cy="192.0" r="3.42" fill="var(--dot-low)" class="dot" style="animation-delay:0.55s"><title>2026-09-10: 2 contributions</title></circle>
-  <circle cx="656.1" cy="208.5" r="3.42" fill="var(--dot-low)" class="dot" style="animation-delay:0.57s"><title>2026-09-11: 2 contributions</title></circle>
-  <circle cx="656.1" cy="225.0" r="3.67" fill="var(--dot-low)" class="dot" style="animation-delay:0.59s"><title>2026-09-12: 3 contributions</title></circle>
-  <circle cx="672.0" cy="126.0" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.48s"><title>2026-09-13: 1 contributions</title></circle>
+  <circle cx="656.1" cy="192.0" r="3.37" fill="var(--dot-low)" class="dot" style="animation-delay:0.55s"><title>2026-09-10: 2 contributions</title></circle>
+  <circle cx="656.1" cy="208.5" r="3.37" fill="var(--dot-low)" class="dot" style="animation-delay:0.57s"><title>2026-09-11: 2 contributions</title></circle>
+  <circle cx="656.1" cy="225.0" r="3.62" fill="var(--dot-low)" class="dot" style="animation-delay:0.59s"><title>2026-09-12: 3 contributions</title></circle>
+  <circle cx="672.0" cy="126.0" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.48s"><title>2026-09-13: 1 contributions</title></circle>
   <circle cx="672.0" cy="142.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.50s"><title>2026-09-14: 0 contributions</title></circle>
   <circle cx="672.0" cy="159.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.52s"><title>2026-09-15: 0 contributions</title></circle>
-  <circle cx="672.0" cy="175.5" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.54s"><title>2026-09-16: 1 contributions</title></circle>
+  <circle cx="672.0" cy="175.5" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.54s"><title>2026-09-16: 1 contributions</title></circle>
   <circle cx="672.0" cy="192.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.56s"><title>2026-09-17: 0 contributions</title></circle>
   <circle cx="672.0" cy="208.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.58s"><title>2026-09-18: 0 contributions</title></circle>
   <circle cx="672.0" cy="225.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.60s"><title>2026-09-19: 0 contributions</title></circle>
   <circle cx="687.9" cy="126.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.49s"><title>2026-09-20: 0 contributions</title></circle>
   <circle cx="687.9" cy="142.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.51s"><title>2026-09-21: 0 contributions</title></circle>
-  <circle cx="687.9" cy="159.0" r="3.42" fill="var(--dot-low)" class="dot" style="animation-delay:0.53s"><title>2026-09-22: 2 contributions</title></circle>
+  <circle cx="687.9" cy="159.0" r="3.37" fill="var(--dot-low)" class="dot" style="animation-delay:0.53s"><title>2026-09-22: 2 contributions</title></circle>
   <circle cx="687.9" cy="175.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.55s"><title>2026-09-23: 0 contributions</title></circle>
   <circle cx="687.9" cy="192.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.57s"><title>2026-09-24: 0 contributions</title></circle>
-  <circle cx="687.9" cy="208.5" r="3.67" fill="var(--dot-low)" class="dot" style="animation-delay:0.59s"><title>2026-09-25: 3 contributions</title></circle>
-  <circle cx="687.9" cy="225.0" r="3.42" fill="var(--dot-low)" class="dot" style="animation-delay:0.61s"><title>2026-09-26: 2 contributions</title></circle>
-  <circle cx="703.8" cy="126.0" r="3.88" fill="var(--dot-low)" class="dot" style="animation-delay:0.50s"><title>2026-09-27: 4 contributions</title></circle>
+  <circle cx="687.9" cy="208.5" r="3.62" fill="var(--dot-low)" class="dot" style="animation-delay:0.59s"><title>2026-09-25: 3 contributions</title></circle>
+  <circle cx="687.9" cy="225.0" r="3.37" fill="var(--dot-low)" class="dot" style="animation-delay:0.61s"><title>2026-09-26: 2 contributions</title></circle>
+  <circle cx="703.8" cy="126.0" r="3.82" fill="var(--dot-low)" class="dot" style="animation-delay:0.50s"><title>2026-09-27: 4 contributions</title></circle>
   <circle cx="703.8" cy="142.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.52s"><title>2026-09-28: 0 contributions</title></circle>
   <circle cx="703.8" cy="159.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.54s"><title>2026-09-29: 0 contributions</title></circle>
   <circle cx="703.8" cy="175.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.56s"><title>2026-09-30: 0 contributions</title></circle>
@@ -395,58 +395,58 @@
   <circle cx="703.8" cy="225.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.62s"><title>2026-10-03: 0 contributions</title></circle>
   <circle cx="719.7" cy="126.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.52s"><title>2026-10-04: 0 contributions</title></circle>
   <circle cx="719.7" cy="142.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.54s"><title>2026-10-05: 0 contributions</title></circle>
-  <circle cx="719.7" cy="159.0" r="3.42" fill="var(--dot-low)" class="dot" style="animation-delay:0.56s"><title>2026-10-06: 2 contributions</title></circle>
+  <circle cx="719.7" cy="159.0" r="3.37" fill="var(--dot-low)" class="dot" style="animation-delay:0.56s"><title>2026-10-06: 2 contributions</title></circle>
   <circle cx="719.7" cy="175.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.58s"><title>2026-10-07: 0 contributions</title></circle>
-  <circle cx="719.7" cy="192.0" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.60s"><title>2026-10-08: 1 contributions</title></circle>
-  <circle cx="719.7" cy="208.5" r="4.07" fill="var(--dot-low)" class="dot" style="animation-delay:0.62s"><title>2026-10-09: 5 contributions</title></circle>
+  <circle cx="719.7" cy="192.0" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.60s"><title>2026-10-08: 1 contributions</title></circle>
+  <circle cx="719.7" cy="208.5" r="4.00" fill="var(--dot-low)" class="dot" style="animation-delay:0.62s"><title>2026-10-09: 5 contributions</title></circle>
   <circle cx="719.7" cy="225.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.64s"><title>2026-10-10: 0 contributions</title></circle>
   <circle cx="735.6" cy="126.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.53s"><title>2026-10-11: 0 contributions</title></circle>
   <circle cx="735.6" cy="142.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.55s"><title>2026-10-12: 0 contributions</title></circle>
   <circle cx="735.6" cy="159.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.57s"><title>2026-10-13: 0 contributions</title></circle>
-  <circle cx="735.6" cy="175.5" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.59s"><title>2026-10-14: 1 contributions</title></circle>
+  <circle cx="735.6" cy="175.5" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.59s"><title>2026-10-14: 1 contributions</title></circle>
   <circle cx="735.6" cy="192.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.61s"><title>2026-10-15: 0 contributions</title></circle>
-  <circle cx="735.6" cy="208.5" r="3.42" fill="var(--dot-low)" class="dot" style="animation-delay:0.63s"><title>2026-10-16: 2 contributions</title></circle>
-  <circle cx="735.6" cy="225.0" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.65s"><title>2026-10-17: 1 contributions</title></circle>
+  <circle cx="735.6" cy="208.5" r="3.37" fill="var(--dot-low)" class="dot" style="animation-delay:0.63s"><title>2026-10-16: 2 contributions</title></circle>
+  <circle cx="735.6" cy="225.0" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.65s"><title>2026-10-17: 1 contributions</title></circle>
   <circle cx="751.5" cy="126.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.54s"><title>2026-10-18: 0 contributions</title></circle>
   <circle cx="751.5" cy="142.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.56s"><title>2026-10-19: 0 contributions</title></circle>
   <circle cx="751.5" cy="159.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.58s"><title>2026-10-20: 0 contributions</title></circle>
   <circle cx="751.5" cy="175.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.60s"><title>2026-10-21: 0 contributions</title></circle>
-  <circle cx="751.5" cy="192.0" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.62s"><title>2026-10-22: 1 contributions</title></circle>
-  <circle cx="751.5" cy="208.5" r="4.68" fill="var(--dot-mid)" class="dot" style="animation-delay:0.64s"><title>2026-10-23: 9 contributions</title></circle>
+  <circle cx="751.5" cy="192.0" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.62s"><title>2026-10-22: 1 contributions</title></circle>
+  <circle cx="751.5" cy="208.5" r="4.58" fill="var(--dot-mid)" class="dot" style="animation-delay:0.64s"><title>2026-10-23: 9 contributions</title></circle>
   <circle cx="751.5" cy="225.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.66s"><title>2026-10-24: 0 contributions</title></circle>
   <circle cx="767.4" cy="126.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.55s"><title>2026-10-25: 0 contributions</title></circle>
-  <circle cx="767.4" cy="142.5" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.57s"><title>2026-10-26: 1 contributions</title></circle>
-  <circle cx="767.4" cy="159.0" r="3.88" fill="var(--dot-low)" class="dot" style="animation-delay:0.59s"><title>2026-10-27: 4 contributions</title></circle>
-  <circle cx="767.4" cy="175.5" r="3.42" fill="var(--dot-low)" class="dot" style="animation-delay:0.61s"><title>2026-10-28: 2 contributions</title></circle>
-  <circle cx="767.4" cy="192.0" r="3.67" fill="var(--dot-low)" class="dot" style="animation-delay:0.63s"><title>2026-10-29: 3 contributions</title></circle>
+  <circle cx="767.4" cy="142.5" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.57s"><title>2026-10-26: 1 contributions</title></circle>
+  <circle cx="767.4" cy="159.0" r="3.82" fill="var(--dot-low)" class="dot" style="animation-delay:0.59s"><title>2026-10-27: 4 contributions</title></circle>
+  <circle cx="767.4" cy="175.5" r="3.37" fill="var(--dot-low)" class="dot" style="animation-delay:0.61s"><title>2026-10-28: 2 contributions</title></circle>
+  <circle cx="767.4" cy="192.0" r="3.62" fill="var(--dot-low)" class="dot" style="animation-delay:0.63s"><title>2026-10-29: 3 contributions</title></circle>
   <circle cx="767.4" cy="208.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.65s"><title>2026-10-30: 0 contributions</title></circle>
   <circle cx="767.4" cy="225.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.67s"><title>2026-10-31: 0 contributions</title></circle>
   <circle cx="783.3" cy="126.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.56s"><title>2026-11-01: 0 contributions</title></circle>
-  <circle cx="783.3" cy="142.5" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.58s"><title>2026-11-02: 1 contributions</title></circle>
+  <circle cx="783.3" cy="142.5" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.58s"><title>2026-11-02: 1 contributions</title></circle>
   <circle cx="783.3" cy="159.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.60s"><title>2026-11-03: 0 contributions</title></circle>
   <circle cx="783.3" cy="175.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.62s"><title>2026-11-04: 0 contributions</title></circle>
   <circle cx="783.3" cy="192.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.64s"><title>2026-11-05: 0 contributions</title></circle>
   <circle cx="783.3" cy="208.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.66s"><title>2026-11-06: 0 contributions</title></circle>
   <circle cx="783.3" cy="225.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.68s"><title>2026-11-07: 0 contributions</title></circle>
-  <circle cx="799.2" cy="126.0" r="3.42" fill="var(--dot-low)" class="dot" style="animation-delay:0.58s"><title>2026-11-08: 2 contributions</title></circle>
+  <circle cx="799.2" cy="126.0" r="3.37" fill="var(--dot-low)" class="dot" style="animation-delay:0.58s"><title>2026-11-08: 2 contributions</title></circle>
   <circle cx="799.2" cy="142.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.60s"><title>2026-11-09: 0 contributions</title></circle>
   <circle cx="799.2" cy="159.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.62s"><title>2026-11-10: 0 contributions</title></circle>
   <circle cx="799.2" cy="175.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.64s"><title>2026-11-11: 0 contributions</title></circle>
-  <circle cx="799.2" cy="192.0" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.66s"><title>2026-11-12: 1 contributions</title></circle>
+  <circle cx="799.2" cy="192.0" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.66s"><title>2026-11-12: 1 contributions</title></circle>
   <circle cx="799.2" cy="208.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.68s"><title>2026-11-13: 0 contributions</title></circle>
   <circle cx="799.2" cy="225.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.70s"><title>2026-11-14: 0 contributions</title></circle>
   <circle cx="815.1" cy="126.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.59s"><title>2026-11-15: 0 contributions</title></circle>
   <circle cx="815.1" cy="142.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.61s"><title>2026-11-16: 0 contributions</title></circle>
-  <circle cx="815.1" cy="159.0" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.63s"><title>2026-11-17: 1 contributions</title></circle>
+  <circle cx="815.1" cy="159.0" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.63s"><title>2026-11-17: 1 contributions</title></circle>
   <circle cx="815.1" cy="175.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.65s"><title>2026-11-18: 0 contributions</title></circle>
   <circle cx="815.1" cy="192.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.67s"><title>2026-11-19: 0 contributions</title></circle>
   <circle cx="815.1" cy="208.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.69s"><title>2026-11-20: 0 contributions</title></circle>
   <circle cx="815.1" cy="225.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.71s"><title>2026-11-21: 0 contributions</title></circle>
-  <circle cx="831.0" cy="126.0" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.60s"><title>2026-11-22: 1 contributions</title></circle>
+  <circle cx="831.0" cy="126.0" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.60s"><title>2026-11-22: 1 contributions</title></circle>
   <circle cx="831.0" cy="142.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.62s"><title>2026-11-23: 0 contributions</title></circle>
   <circle cx="831.0" cy="159.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.64s"><title>2026-11-24: 0 contributions</title></circle>
-  <circle cx="831.0" cy="175.5" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.66s"><title>2026-11-25: 1 contributions</title></circle>
-  <circle cx="831.0" cy="192.0" r="3.88" fill="var(--dot-low)" class="dot" style="animation-delay:0.68s"><title>2026-11-26: 4 contributions</title></circle>
+  <circle cx="831.0" cy="175.5" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.66s"><title>2026-11-25: 1 contributions</title></circle>
+  <circle cx="831.0" cy="192.0" r="3.82" fill="var(--dot-low)" class="dot" style="animation-delay:0.68s"><title>2026-11-26: 4 contributions</title></circle>
   <circle cx="831.0" cy="208.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.70s"><title>2026-11-27: 0 contributions</title></circle>
   <circle cx="831.0" cy="225.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.72s"><title>2026-11-28: 0 contributions</title></circle>
   <circle cx="846.9" cy="126.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.61s"><title>2026-11-29: 0 contributions</title></circle>
@@ -454,9 +454,9 @@
   <circle cx="846.9" cy="159.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.65s"><title>2026-12-01: 0 contributions</title></circle>
   <circle cx="846.9" cy="175.5" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.67s"><title>2026-12-02: 0 contributions</title></circle>
   <circle cx="846.9" cy="192.0" r="1.35" fill="var(--dot-zero)" class="dot" style="animation-delay:0.69s"><title>2026-12-03: 0 contributions</title></circle>
-  <circle cx="846.9" cy="208.5" r="3.09" fill="var(--dot-low)" class="dot" style="animation-delay:0.71s"><title>2026-12-04: 1 contributions</title></circle>
-  <circle cx="846.9" cy="225.0" r="3.67" fill="var(--dot-low)" class="dot" style="animation-delay:0.73s"><title>2026-12-05: 3 contributions</title></circle>
-  <circle cx="862.8" cy="126.0" r="6.10" fill="var(--dot-high)" class="dot" style="animation-delay:0.62s"><title>2026-12-06: 23 contributions</title></circle>
+  <circle cx="846.9" cy="208.5" r="3.06" fill="var(--dot-low)" class="dot" style="animation-delay:0.71s"><title>2026-12-04: 1 contributions</title></circle>
+  <circle cx="846.9" cy="225.0" r="3.62" fill="var(--dot-low)" class="dot" style="animation-delay:0.73s"><title>2026-12-05: 3 contributions</title></circle>
+  <circle cx="862.8" cy="126.0" r="6.10" fill="var(--dot-high)" class="dot" style="animation-delay:0.62s"><title>2026-12-06: 25 contributions</title></circle>
 
 
   <!-- Halftone Scale Legend -->
@@ -465,5 +465,5 @@
   <circle cx="78" cy="260" r="2.5" fill="var(--dot-low)" />
   <circle cx="92" cy="260" r="3.8" fill="var(--dot-mid)" />
   <circle cx="108" cy="260" r="5.2" fill="var(--dot-high)" />
-  <text x="122" y="264" class="mono" font-size="10" fill="var(--muted)">More · peak 23/day · dot radius ∝ √contributions · hover any dot for date</text>
+  <text x="122" y="264" class="mono" font-size="10" fill="var(--muted)">More · peak 25/day · dot radius ∝ √contributions · hover any dot for date</text>
 </svg>
