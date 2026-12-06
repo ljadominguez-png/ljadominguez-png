@@ -33,12 +33,12 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ljadominguez-png/ljadominguez-png/profilescape-output/stats-dark.svg" />
-  <img src="https://raw.githubusercontent.com/ljadominguez-png/ljadominguez-png/profilescape-output/stats-light.svg" alt="GitHub stats: 161 contributions in the last 12 months. Current streak: 3 days, Longest streak: 14 days, Commits: 110 past year, All-time: 163 since 2025, Best week: 15 in 7 days, On GitHub: 1 year." width="100%" />
+  <img src="https://raw.githubusercontent.com/ljadominguez-png/ljadominguez-png/profilescape-output/stats-light.svg" alt="GitHub stats: 163 contributions in the last 12 months. Current streak: 3 days, Longest streak: 14 days, Commits: 112 past year, All-time: 165 since 2025, Best week: 16 in 7 days, On GitHub: 1 year." width="100%" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ljadominguez-png/ljadominguez-png/profilescape-output/3d-dark.svg" />
-  <img src="https://raw.githubusercontent.com/ljadominguez-png/ljadominguez-png/profilescape-output/3d-light.svg" alt="3D contribution landscape: 161 contributions in the last year" width="100%" />
+  <img src="https://raw.githubusercontent.com/ljadominguez-png/ljadominguez-png/profilescape-output/3d-light.svg" alt="3D contribution landscape: 163 contributions in the last year" width="100%" />
 </picture>
 
 <picture>
