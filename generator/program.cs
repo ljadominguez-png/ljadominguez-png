@@ -338,9 +338,14 @@ await File.WriteAllTextAsync(Path.Combine(outputDir, "03-stats.svg"), statsSvg);
 // =========================================================================
 // 4. HALFTONE CONTRIBUTION LANDSCAPE (04-halftone.svg)
 // =========================================================================
+// =========================================================================
+// 4. HALFTONE CONTRIBUTION LANDSCAPE (04-halftone.svg)
+// =========================================================================
 var halftoneDotsSvg = new StringBuilder();
-double gridX = 36, gridY = 126;
-double colStep = 15.9, rowStep = 16.5;
+double gridX = 28, gridY = 132;
+int cols = Math.Max(1, weeks.Count);
+double colStep = cols > 1 ? 842.0 / (cols - 1) : 15.9;
+double rowStep = 16.2;
 
 for (int w = 0; w < weeks.Count; w++)
 {
@@ -364,46 +369,46 @@ for (int w = 0; w < weeks.Count; w++)
 }
 
 string halftoneSvg = $$"""
-<svg width="900" height="284" viewBox="0 0 900 284" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="288" viewBox="0 0 900 288" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
 {{SharedStyles}}
   </defs>
-  <rect x="0.5" y="0.5" width="899" height="283" rx="12" fill="var(--card)" stroke="var(--border)" />
+  <rect x="0.5" y="0.5" width="899" height="287" rx="12" fill="var(--card)" stroke="var(--border)" />
 
-  <text x="28" y="32" class="mono eyebrow">CONTRIBUTION LANDSCAPE · HALFTONE</text>
-  <text x="28" y="68" class="sans big-num">{{totalYear:N0}} <tspan class="sans muted" font-size="14" font-weight="400">contributions in the last year</tspan></text>
+  <text x="28" y="30" class="mono eyebrow">CONTRIBUTION LANDSCAPE · HALFTONE</text>
+  <text x="28" y="70" class="sans big-num">{{totalYear:N0}}</text>
+  <text x="28" y="92" class="sans muted" font-size="13">contributions in the last year</text>
 
-  <!-- Right 2x2 Summary Metrics -->
-  <text x="556" y="32" class="mono" font-size="9.5" fill="var(--muted)">BEST DAY</text>
-  <text x="556" y="50" class="sans stat-val">{{bestDay.ContributionCount}}</text>
-  <text x="556" y="63" class="mono" font-size="9.5" fill="var(--muted)">{{EscapeXml(bestDayLabel)}}</text>
+  <!-- Right 2x2 Summary Metrics (cleanly spaced) -->
+  <text x="540" y="30" class="mono" font-size="9.5" fill="var(--muted)">BEST DAY</text>
+  <text x="540" y="49" class="sans stat-val">{{bestDay.ContributionCount}}</text>
+  <text x="540" y="63" class="mono" font-size="9.5" fill="var(--muted)">{{EscapeXml(bestDayLabel)}}</text>
 
-  <text x="716" y="32" class="mono" font-size="9.5" fill="var(--muted)">BUSIEST MONTH</text>
-  <text x="716" y="50" class="sans stat-val">{{EscapeXml(busiestMonthTitle)}}</text>
-  <text x="716" y="63" class="mono" font-size="9.5" fill="var(--muted)">{{busiestMonthCount}} contributions</text>
+  <text x="712" y="30" class="mono" font-size="9.5" fill="var(--muted)">BUSIEST MONTH</text>
+  <text x="712" y="49" class="sans stat-val">{{EscapeXml(busiestMonthTitle)}}</text>
+  <text x="712" y="63" class="mono" font-size="9.5" fill="var(--muted)">{{busiestMonthCount}} contributions</text>
 
-  <text x="556" y="84" class="mono" font-size="9.5" fill="var(--muted)">FAVOURITE WEEKDAY</text>
-  <text x="556" y="102" class="sans stat-val">{{favWeekdayName}}</text>
-  <text x="556" y="114" class="mono" font-size="9.5" fill="var(--muted)">{{favWeekdayCount}} contributions</text>
+  <text x="540" y="85" class="mono" font-size="9.5" fill="var(--muted)">FAVOURITE WEEKDAY</text>
+  <text x="540" y="104" class="sans stat-val">{{favWeekdayName}}</text>
+  <text x="540" y="117" class="mono" font-size="9.5" fill="var(--muted)">{{favWeekdayCount}} contributions</text>
 
-  <text x="716" y="84" class="mono" font-size="9.5" fill="var(--muted)">ACTIVE DAYS</text>
-  <text x="716" y="102" class="sans stat-val">{{activeDays}}</text>
-  <text x="716" y="114" class="mono" font-size="9.5" fill="var(--muted)">of {{allDays.Count}} · {{activePct}}%</text>
+  <text x="712" y="85" class="mono" font-size="9.5" fill="var(--muted)">ACTIVE DAYS</text>
+  <text x="712" y="104" class="sans stat-val">{{activeDays}}</text>
+  <text x="712" y="117" class="mono" font-size="9.5" fill="var(--muted)">of {{allDays.Count}} · {{activePct}}%</text>
 
   <!-- 53x7 Halftone Matrix -->
 {{halftoneDotsSvg}}
 
   <!-- Halftone Scale Legend -->
-  <text x="28" y="264" class="mono" font-size="10" fill="var(--muted)">Less</text>
-  <circle cx="66" cy="260" r="1.4" fill="var(--dot-zero)" />
-  <circle cx="78" cy="260" r="2.5" fill="var(--dot-low)" />
-  <circle cx="92" cy="260" r="3.8" fill="var(--dot-mid)" />
-  <circle cx="108" cy="260" r="5.2" fill="var(--dot-high)" />
-  <text x="122" y="264" class="mono" font-size="10" fill="var(--muted)">More · peak {{maxDayCount}}/day · dot radius ∝ √contributions · hover any dot for date</text>
+  <text x="28" y="268" class="mono" font-size="10" fill="var(--muted)">Less</text>
+  <circle cx="66" cy="264" r="1.4" fill="var(--dot-zero)" />
+  <circle cx="78" cy="264" r="2.5" fill="var(--dot-low)" />
+  <circle cx="92" cy="264" r="3.8" fill="var(--dot-mid)" />
+  <circle cx="108" cy="264" r="5.2" fill="var(--dot-high)" />
+  <text x="122" y="268" class="mono" font-size="10" fill="var(--muted)">More · peak {{maxDayCount}}/day · dot radius ∝ √contributions · hover any dot for date</text>
 </svg>
 """;
 await File.WriteAllTextAsync(Path.Combine(outputDir, "04-halftone.svg"), halftoneSvg);
-
 // =========================================================================
 // 5. MONOCHROME LANGUAGE BAR (05-languages.svg)
 // =========================================================================
