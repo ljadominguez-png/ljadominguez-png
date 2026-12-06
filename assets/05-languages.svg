@@ -75,7 +75,7 @@
         0%, 100% { fill: var(--surface-container); }
         50% { fill: var(--surface-container-high); }
       }
-      @keyframes expShapeLoop {
+      @keyframes expDotWave {
         0%, 100% { opacity: 1; }
         50% { opacity: 0.42; }
       }
@@ -87,7 +87,7 @@
       .exp-pulse { animation: expPulse 2.4s cubic-bezier(0.34, 1.45, 0.64, 1.0) infinite; }
       .exp-caret { animation: expCaret 1.05s steps(1) infinite; }
       .exp-tile { animation: expSurfaceShift 3.2s cubic-bezier(0.34, 1.45, 0.64, 1.0) infinite; }
-      .exp-shape-loop { animation: expShapeLoop 2.6s cubic-bezier(0.34, 1.45, 0.64, 1.0) infinite; }
+      .exp-dot { animation: expDotWave 2.6s cubic-bezier(0.34, 1.45, 0.64, 1.0) infinite; }
       .exp-bar { animation: expBarWave 3.0s cubic-bezier(0.34, 1.45, 0.64, 1.0) infinite; }
     </style>
   </defs>
