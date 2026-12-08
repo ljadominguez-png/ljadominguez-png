@@ -96,7 +96,7 @@
   <text x="28" y="60" class="sans m3-num">200 <tspan class="sans m3-muted" font-size="15" font-weight="500">contributions</tspan></text>
   <rect x="28.0" y="88.0" width="128" height="58" rx="14" fill="var(--surface-container)" />
   <text x="40.0" y="108.0" class="mono" font-size="10" fill="var(--on-surface-variant)">CURRENT STREAK</text>
-  <text x="40.0" y="132.0" class="sans m3-stat">3 <tspan class="mono m3-muted" font-weight="400">days</tspan></text>
+  <text x="40.0" y="132.0" class="sans m3-stat">0 <tspan class="mono m3-muted" font-weight="400">days</tspan></text>
   <rect x="164.0" y="88.0" width="128" height="58" rx="14" fill="var(--surface-container)" />
   <text x="176.0" y="108.0" class="mono" font-size="10" fill="var(--on-surface-variant)">LONGEST STREAK</text>
   <text x="176.0" y="132.0" class="sans m3-stat">14 <tspan class="mono m3-muted" font-weight="400">days</tspan></text>
