@@ -94,7 +94,7 @@
   <rect x="0.5" y="0.5" width="899" height="291" rx="24" fill="var(--surface-container-low)" stroke="var(--outline)" />
 
   <text x="28" y="31" class="mono m3-label">CONTRIBUTION LANDSCAPE · M3 HALFTONE</text>
-  <text x="28" y="72" class="sans m3-num">200</text>
+  <text x="28" y="72" class="sans m3-num">201</text>
   <text x="28" y="96" class="sans m3-muted" font-size="14">contributions in the last year</text>
 
   <rect x="534" y="18" width="164" height="53" rx="14" fill="var(--surface-container)" />
@@ -103,7 +103,7 @@
 
   <rect x="708" y="18" width="164" height="53" rx="14" fill="var(--surface-container)" />
   <text x="720" y="34" class="mono" font-size="10" fill="var(--on-surface-variant)">BUSIEST MONTH</text>
-  <text x="720" y="53" class="sans m3-stat">Dec 2026 <tspan class="mono m3-muted" font-size="11" font-weight="400">(53)</tspan></text>
+  <text x="720" y="53" class="sans m3-stat">Dec 2026 <tspan class="mono m3-muted" font-size="11" font-weight="400">(54)</tspan></text>
 
   <rect x="534" y="77" width="164" height="45" rx="14" fill="var(--surface-container)" />
   <text x="546" y="92" class="mono" font-size="10" fill="var(--on-surface-variant)">FAVOURITE WEEKDAY</text>
@@ -111,7 +111,7 @@
 
   <rect x="708" y="77" width="164" height="45" rx="14" fill="var(--surface-container)" />
   <text x="720" y="92" class="mono" font-size="10" fill="var(--on-surface-variant)">ACTIVE DAYS</text>
-  <text x="720" y="111" class="sans" font-size="15" font-weight="700" fill="var(--on-surface)">70 <tspan class="mono m3-muted" font-size="11" font-weight="400">(19%)</tspan></text>
+  <text x="720" y="111" class="sans" font-size="15" font-weight="700" fill="var(--on-surface)">71 <tspan class="mono m3-muted" font-size="11" font-weight="400">(19%)</tspan></text>
 
   <circle cx="28.0" cy="134.0" r="1.45" fill="var(--dot-zero)"><title>2025-12-07: 0 contributions</title></circle>
   <circle cx="28.0" cy="150.4" r="1.45" fill="var(--dot-zero)"><title>2025-12-08: 0 contributions</title></circle>
@@ -483,6 +483,7 @@
   <circle cx="870.0" cy="183.2" r="1.45" fill="var(--dot-zero)"><title>2026-12-09: 0 contributions</title></circle>
   <circle cx="870.0" cy="199.6" r="1.45" fill="var(--dot-zero)"><title>2026-12-10: 0 contributions</title></circle>
   <circle cx="870.0" cy="216.0" r="1.45" fill="var(--dot-zero)"><title>2026-12-11: 0 contributions</title></circle>
+  <circle cx="870.0" cy="232.4" r="3.00" fill="var(--dot-low)" class="exp-dot" style="animation-delay:2.50s"><animate attributeName="r" values="3.00;3.54;3.00" dur="3.3s" begin="2.50s" repeatCount="indefinite" /><title>2026-12-12: 1 contributions</title></circle>
 
 
   <text x="28" y="272" class="mono m3-muted">Less</text>
