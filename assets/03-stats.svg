@@ -125,50 +125,50 @@
   <rect x="513.1" y="203.5" width="4.9" height="2.5" rx="2.5" fill="var(--dot-zero)" class="exp-bar" style="animation-delay:0.72s" />
   <rect x="520.6" y="203.5" width="4.9" height="2.5" rx="2.5" fill="var(--dot-zero)" class="exp-bar" style="animation-delay:0.84s" />
   <rect x="528.1" y="203.5" width="4.9" height="2.5" rx="2.5" fill="var(--dot-zero)" class="exp-bar" style="animation-delay:0.96s" />
-  <rect x="535.6" y="203.5" width="4.9" height="2.5" rx="2.5" fill="var(--dot-zero)" class="exp-bar" style="animation-delay:1.08s" />
-  <rect x="543.1" y="173.4" width="4.9" height="32.6" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:1.20s" />
-  <rect x="550.6" y="203.5" width="4.9" height="2.5" rx="2.5" fill="var(--dot-zero)" class="exp-bar" style="animation-delay:1.32s" />
-  <rect x="558.1" y="203.0" width="4.9" height="3.0" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.00s" />
+  <rect x="535.6" y="173.4" width="4.9" height="32.6" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:1.08s" />
+  <rect x="543.1" y="203.5" width="4.9" height="2.5" rx="2.5" fill="var(--dot-zero)" class="exp-bar" style="animation-delay:1.20s" />
+  <rect x="550.6" y="203.0" width="4.9" height="3.0" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:1.32s" />
+  <rect x="558.1" y="203.5" width="4.9" height="2.5" rx="2.5" fill="var(--dot-zero)" class="exp-bar" style="animation-delay:0.00s" />
   <rect x="565.6" y="203.5" width="4.9" height="2.5" rx="2.5" fill="var(--dot-zero)" class="exp-bar" style="animation-delay:0.12s" />
-  <rect x="573.1" y="203.5" width="4.9" height="2.5" rx="2.5" fill="var(--dot-zero)" class="exp-bar" style="animation-delay:0.24s" />
-  <rect x="580.6" y="200.1" width="4.9" height="5.9" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.36s" />
+  <rect x="573.1" y="200.1" width="4.9" height="5.9" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.24s" />
+  <rect x="580.6" y="203.5" width="4.9" height="2.5" rx="2.5" fill="var(--dot-zero)" class="exp-bar" style="animation-delay:0.36s" />
   <rect x="588.2" y="203.5" width="4.9" height="2.5" rx="2.5" fill="var(--dot-zero)" class="exp-bar" style="animation-delay:0.48s" />
   <rect x="595.7" y="203.5" width="4.9" height="2.5" rx="2.5" fill="var(--dot-zero)" class="exp-bar" style="animation-delay:0.60s" />
   <rect x="603.2" y="203.5" width="4.9" height="2.5" rx="2.5" fill="var(--dot-zero)" class="exp-bar" style="animation-delay:0.72s" />
   <rect x="610.7" y="203.5" width="4.9" height="2.5" rx="2.5" fill="var(--dot-zero)" class="exp-bar" style="animation-delay:0.84s" />
   <rect x="618.2" y="203.5" width="4.9" height="2.5" rx="2.5" fill="var(--dot-zero)" class="exp-bar" style="animation-delay:0.96s" />
-  <rect x="625.7" y="203.5" width="4.9" height="2.5" rx="2.5" fill="var(--dot-zero)" class="exp-bar" style="animation-delay:1.08s" />
-  <rect x="633.2" y="203.0" width="4.9" height="3.0" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:1.20s" />
-  <rect x="640.7" y="203.5" width="4.9" height="2.5" rx="2.5" fill="var(--dot-zero)" class="exp-bar" style="animation-delay:1.32s" />
-  <rect x="648.2" y="200.1" width="4.9" height="5.9" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.00s" />
+  <rect x="625.7" y="203.0" width="4.9" height="3.0" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:1.08s" />
+  <rect x="633.2" y="203.5" width="4.9" height="2.5" rx="2.5" fill="var(--dot-zero)" class="exp-bar" style="animation-delay:1.20s" />
+  <rect x="640.7" y="200.1" width="4.9" height="5.9" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:1.32s" />
+  <rect x="648.2" y="203.5" width="4.9" height="2.5" rx="2.5" fill="var(--dot-zero)" class="exp-bar" style="animation-delay:0.00s" />
   <rect x="655.7" y="203.5" width="4.9" height="2.5" rx="2.5" fill="var(--dot-zero)" class="exp-bar" style="animation-delay:0.12s" />
   <rect x="663.2" y="203.5" width="4.9" height="2.5" rx="2.5" fill="var(--dot-zero)" class="exp-bar" style="animation-delay:0.24s" />
   <rect x="670.8" y="203.5" width="4.9" height="2.5" rx="2.5" fill="var(--dot-zero)" class="exp-bar" style="animation-delay:0.36s" />
   <rect x="678.3" y="203.5" width="4.9" height="2.5" rx="2.5" fill="var(--dot-zero)" class="exp-bar" style="animation-delay:0.48s" />
   <rect x="685.8" y="203.5" width="4.9" height="2.5" rx="2.5" fill="var(--dot-zero)" class="exp-bar" style="animation-delay:0.60s" />
   <rect x="693.3" y="203.5" width="4.9" height="2.5" rx="2.5" fill="var(--dot-zero)" class="exp-bar" style="animation-delay:0.72s" />
-  <rect x="700.8" y="203.5" width="4.9" height="2.5" rx="2.5" fill="var(--dot-zero)" class="exp-bar" style="animation-delay:0.84s" />
-  <rect x="708.3" y="164.6" width="4.9" height="41.4" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.96s" />
-  <rect x="715.8" y="179.4" width="4.9" height="26.6" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:1.08s" />
-  <rect x="723.3" y="188.2" width="4.9" height="17.8" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:1.20s" />
-  <rect x="730.8" y="167.5" width="4.9" height="38.5" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:1.32s" />
-  <rect x="738.3" y="179.4" width="4.9" height="26.6" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.00s" />
-  <rect x="745.8" y="194.2" width="4.9" height="11.8" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.12s" />
-  <rect x="753.4" y="188.2" width="4.9" height="17.8" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.24s" />
-  <rect x="760.9" y="167.5" width="4.9" height="38.5" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.36s" />
-  <rect x="768.4" y="200.1" width="4.9" height="5.9" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.48s" />
-  <rect x="775.9" y="185.3" width="4.9" height="20.7" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.60s" />
-  <rect x="783.4" y="194.2" width="4.9" height="11.8" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.72s" />
-  <rect x="790.9" y="182.3" width="4.9" height="23.7" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.84s" />
-  <rect x="798.4" y="194.2" width="4.9" height="11.8" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.96s" />
+  <rect x="700.8" y="164.6" width="4.9" height="41.4" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.84s" />
+  <rect x="708.3" y="179.4" width="4.9" height="26.6" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.96s" />
+  <rect x="715.8" y="188.2" width="4.9" height="17.8" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:1.08s" />
+  <rect x="723.3" y="167.5" width="4.9" height="38.5" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:1.20s" />
+  <rect x="730.8" y="179.4" width="4.9" height="26.6" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:1.32s" />
+  <rect x="738.3" y="194.2" width="4.9" height="11.8" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.00s" />
+  <rect x="745.8" y="188.2" width="4.9" height="17.8" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.12s" />
+  <rect x="753.4" y="167.5" width="4.9" height="38.5" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.24s" />
+  <rect x="760.9" y="200.1" width="4.9" height="5.9" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.36s" />
+  <rect x="768.4" y="185.3" width="4.9" height="20.7" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.48s" />
+  <rect x="775.9" y="194.2" width="4.9" height="11.8" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.60s" />
+  <rect x="783.4" y="182.3" width="4.9" height="23.7" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.72s" />
+  <rect x="790.9" y="194.2" width="4.9" height="11.8" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.84s" />
+  <rect x="798.4" y="176.4" width="4.9" height="29.6" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.96s" />
   <rect x="805.9" y="176.4" width="4.9" height="29.6" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:1.08s" />
-  <rect x="813.4" y="176.4" width="4.9" height="29.6" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:1.20s" />
-  <rect x="820.9" y="203.0" width="4.9" height="3.0" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:1.32s" />
-  <rect x="828.5" y="197.1" width="4.9" height="8.9" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.00s" />
-  <rect x="836.0" y="203.0" width="4.9" height="3.0" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.12s" />
-  <rect x="843.5" y="188.2" width="4.9" height="17.8" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.24s" />
-  <rect x="851.0" y="194.2" width="4.9" height="11.8" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.36s" />
-  <rect x="858.5" y="58.0" width="4.9" height="148.0" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.48s" />
+  <rect x="813.4" y="203.0" width="4.9" height="3.0" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:1.20s" />
+  <rect x="820.9" y="197.1" width="4.9" height="8.9" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:1.32s" />
+  <rect x="828.5" y="203.0" width="4.9" height="3.0" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.00s" />
+  <rect x="836.0" y="188.2" width="4.9" height="17.8" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.12s" />
+  <rect x="843.5" y="194.2" width="4.9" height="11.8" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.24s" />
+  <rect x="851.0" y="58.0" width="4.9" height="148.0" rx="2.5" fill="var(--primary)" class="exp-bar" style="animation-delay:0.36s" />
+  <rect x="858.5" y="203.5" width="4.9" height="2.5" rx="2.5" fill="var(--dot-zero)" class="exp-bar" style="animation-delay:0.48s" />
 
   <text x="468" y="226" class="mono m3-muted">12 months ago</text>
   <text x="667" y="226" text-anchor="middle" class="mono m3-muted">- avg 4 / week -</text>
