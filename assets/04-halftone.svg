@@ -480,6 +480,7 @@
   <circle cx="870.0" cy="134.0" r="1.45" fill="var(--dot-zero)"><title>2026-12-13: 0 contributions</title></circle>
   <circle cx="870.0" cy="150.4" r="1.45" fill="var(--dot-zero)"><title>2026-12-14: 0 contributions</title></circle>
   <circle cx="870.0" cy="166.8" r="3.55" fill="var(--dot-low)" class="exp-dot" style="animation-delay:2.22s"><animate attributeName="r" values="3.55;4.19;3.55" dur="3.3s" begin="2.22s" repeatCount="indefinite" /><title>2026-12-15: 4 contributions</title></circle>
+  <circle cx="870.0" cy="183.2" r="1.45" fill="var(--dot-zero)"><title>2026-12-16: 0 contributions</title></circle>
 
 
   <text x="28" y="272" class="mono m3-muted">Less</text>
