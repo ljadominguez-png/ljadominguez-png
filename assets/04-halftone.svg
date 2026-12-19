@@ -483,6 +483,7 @@
   <circle cx="870.0" cy="183.2" r="3.00" fill="var(--dot-low)" class="exp-dot" style="animation-delay:2.29s"><animate attributeName="r" values="3.00;3.54;3.00" dur="3.6s" begin="2.29s" repeatCount="indefinite" /><title>2026-12-16: 1 contributions</title></circle>
   <circle cx="870.0" cy="199.6" r="3.55" fill="var(--dot-low)" class="exp-dot" style="animation-delay:2.36s"><animate attributeName="r" values="3.55;4.19;3.55" dur="2.6s" begin="2.36s" repeatCount="indefinite" /><title>2026-12-17: 4 contributions</title></circle>
   <circle cx="870.0" cy="216.0" r="3.23" fill="var(--dot-low)" class="exp-dot" style="animation-delay:2.43s"><animate attributeName="r" values="3.23;3.81;3.23" dur="3.0s" begin="2.43s" repeatCount="indefinite" /><title>2026-12-18: 2 contributions</title></circle>
+  <circle cx="870.0" cy="232.4" r="1.45" fill="var(--dot-zero)"><title>2026-12-19: 0 contributions</title></circle>
 
 
   <text x="28" y="272" class="mono m3-muted">Less</text>
