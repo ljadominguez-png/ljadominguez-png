@@ -111,7 +111,7 @@
 
   <rect x="708" y="77" width="164" height="45" rx="14" fill="var(--surface-container)" />
   <text x="720" y="92" class="mono" font-size="10" fill="var(--on-surface-variant)">ACTIVE DAYS</text>
-  <text x="720" y="111" class="sans" font-size="15" font-weight="700" fill="var(--on-surface)">75 <tspan class="mono m3-muted" font-size="11" font-weight="400">(21%)</tspan></text>
+  <text x="720" y="111" class="sans" font-size="15" font-weight="700" fill="var(--on-surface)">75 <tspan class="mono m3-muted" font-size="11" font-weight="400">(20%)</tspan></text>
 
   <circle cx="28.0" cy="134.0" r="1.45" fill="var(--dot-zero)"><title>2025-12-21: 0 contributions</title></circle>
   <circle cx="28.0" cy="150.4" r="1.45" fill="var(--dot-zero)"><title>2025-12-22: 0 contributions</title></circle>
@@ -478,6 +478,7 @@
   <circle cx="853.8" cy="216.0" r="3.23" fill="var(--dot-low)" class="exp-dot" style="animation-delay:2.39s"><animate attributeName="r" values="3.23;3.81;3.23" dur="2.6s" begin="2.39s" repeatCount="indefinite" /><title>2026-12-18: 2 contributions</title></circle>
   <circle cx="853.8" cy="232.4" r="1.45" fill="var(--dot-zero)"><title>2026-12-19: 0 contributions</title></circle>
   <circle cx="870.0" cy="134.0" r="1.45" fill="var(--dot-zero)"><title>2026-12-20: 0 contributions</title></circle>
+  <circle cx="870.0" cy="150.4" r="1.45" fill="var(--dot-zero)"><title>2026-12-21: 0 contributions</title></circle>
 
 
   <text x="28" y="272" class="mono m3-muted">Less</text>
